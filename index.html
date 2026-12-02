@@ -115,7 +115,7 @@
     <sc-if value="{{ isHome }}" hint-placeholder-val="{{ true }}">
       <div data-screen-label="Home" style="max-width:900px; margin:0 auto; padding:{{ pagePad }};">
         <h1 style="font-family:'Newsreader', serif; font-weight:500; font-size:{{ h1Home }}; line-height:1.1; margin:0 0 8px;">Dashboard</h1>
-        <p style="margin:0 0 24px; font-size:15px; line-height:1.55; color:var(--text-secondary);">One home for every plan. The China track leads; EMAI preparation runs in parallel.</p>
+        <p style="margin:0 0 24px; font-size:15px; line-height:1.55; color:var(--text-secondary);">Freelancing leads the career plan. Erasmus is the priority study-abroad route, with a China language-program attempt in parallel.</p>
 
         <!-- strategy brief: priority order + wiki insights -->
         <section data-screen-label="Home - Strategy Brief" style="background:var(--surface); border:1px solid var(--border); border-radius:22px; padding:22px 24px; margin-bottom:22px;">
@@ -232,13 +232,13 @@
         <div style="margin-top:22px; background:var(--surface); border:1px solid var(--border); border-radius:16px; padding:16px 20px;">
           <div style="font-size:11.5px; font-weight:700; letter-spacing:0.1em; text-transform:uppercase; color:var(--text-faint); margin-bottom:10px;">Plan linkage</div>
           <div style="display:flex; align-items:center; flex-wrap:wrap; gap:8px; font-size:13px; font-weight:600;">
-            <span style="padding:6px 12px; border-radius:99px; background:var(--border-soft); color:var(--text-secondary);">Portfolio Building</span>
+            <span style="padding:6px 12px; border-radius:99px; background:var(--border-soft); color:var(--text-secondary);">Career &amp; Freelancing</span>
             <span style="color:var(--text-faint);">→</span>
-            <span style="padding:6px 12px; border-radius:99px; background:var(--border-soft); color:var(--text-secondary);">Programming</span>
+            <span style="padding:6px 12px; border-radius:99px; background:var(--border-soft); color:var(--text-secondary);">Data &amp; AI Learning</span>
             <span style="color:var(--text-faint);">→</span>
-            <span style="padding:6px 12px; border-radius:99px; background:var(--accent-muted); color:var(--accent);">Erasmus Mundus tier · Study Abroad Plan</span>
+            <span style="padding:6px 12px; border-radius:99px; background:var(--accent-muted); color:var(--accent);">Erasmus · Study Abroad</span>
           </div>
-          <div style="margin-top:8px; font-size:12.5px; color:var(--text-faint); line-height:1.5;">The portfolio plan defines the projects, the programming plan builds the skills — both feed the EMAI application in the Study Abroad Plan.</div>
+          <div style="margin-top:8px; font-size:12.5px; color:var(--text-faint); line-height:1.5;">Client-ready projects come first; the Learning Guide supplies just-in-time Data/AI skills. Both create evidence for relevant Erasmus applications.</div>
         </div>
       </div>
     </sc-if>
@@ -572,7 +572,7 @@
             <p style="margin:0; font-size:15.5px; line-height:1.55; color:var(--text-secondary);">{{ pfTagline }}</p>
           </div>
           <div style="display:flex; flex-direction:column; gap:8px; background:var(--surface); border:1px solid var(--border); border-radius:16px; padding:16px 20px;">
-            <div style="font-size:11.5px; font-weight:700; letter-spacing:0.1em; text-transform:uppercase; color:var(--text-faint);">The three ranking criteria</div>
+            <div style="font-size:11.5px; font-weight:700; letter-spacing:0.1em; text-transform:uppercase; color:var(--text-faint);">Career and application evidence</div>
             <sc-for list="{{ pfLegend }}" as="lg" hint-placeholder-count="3">
               <div style="display:flex; align-items:center; gap:8px; font-size:13.5px;"><span style="width:10px; height:10px; border-radius:50%; background:{{ lg.dot }};"></span> {{ lg.text }}</div>
             </sc-for>
@@ -587,7 +587,7 @@
           <div style="display:flex; align-items:baseline; justify-content:space-between; gap:12px; flex-wrap:wrap; margin-bottom:6px;">
             <div style="display:flex; align-items:baseline; gap:14px;">
               <div style="font-family:'Newsreader', serif; font-size:26px; font-weight:500;">Zone A · The Gate</div>
-              <div style="font-size:13.5px; color:var(--text-soft);">credit minimums on top of a 180 ECTS first-cycle degree — nothing else matters if this fails</div>
+              <div style="font-size:13.5px; color:var(--text-soft);">confirm each programme's degree and subject-credit rules against its official current-cycle requirements</div>
             </div>
             <span style="font-size:11.5px; font-weight:700; padding:4px 10px; border-radius:99px; background:{{ pfAeBg }}; color:{{ pfAeFg }};">feeds · Academic Excellence</span>
           </div>
@@ -605,7 +605,7 @@
           </div>
           <div style="display:flex; align-items:flex-start; gap:12px; background:var(--accent-soft-bg); border:1.5px solid var(--accent); border-radius:14px; padding:13px 16px;">
             <div onClick="{{ pfGateCheck.togCheck }}" style="width:21px; height:21px; flex:none; margin-top:1px; border-radius:7px; border:1.5px solid {{ pfGateCheck.boxBd }}; background:{{ pfGateCheck.boxBg }}; color:var(--surface); display:flex; align-items:center; justify-content:center; font-size:13px; font-weight:700; cursor:pointer;">{{ pfGateCheck.mark }}</div>
-            <div style="flex:1; font-size:13.5px; line-height:1.55; color:var(--accent-soft-fg);"><strong>Action:</strong> {{ pfGateAction }} <span style="display:inline-block; font-size:11.5px; font-weight:700; color:var(--accent); background:var(--accent-muted); border-radius:99px; padding:2px 10px; margin-left:4px;">Deadline · July 2026</span></div>
+            <div style="flex:1; font-size:13.5px; line-height:1.55; color:var(--accent-soft-fg);"><strong>Action:</strong> {{ pfGateAction }} <span style="display:inline-block; font-size:11.5px; font-weight:700; color:var(--accent); background:var(--accent-muted); border-radius:99px; padding:2px 10px; margin-left:4px;">Verify for each current cycle</span></div>
           </div>
           <div style="margin-top:12px; font-size:13px; line-height:1.55; color:var(--text-secondary);"><strong>Note:</strong> {{ pfGateNote }}</div>
         </section>
@@ -614,7 +614,7 @@
         <section data-screen-label="Zone B - Projects" style="margin-bottom:32px;">
           <div style="display:flex; align-items:baseline; gap:14px; margin-bottom:18px;">
             <div style="font-family:'Newsreader', serif; font-size:26px; font-weight:500;">Zone B · Projects</div>
-            <div style="font-size:13.5px; color:var(--text-soft);">two rows: build all of CORE, then at most one ADDITIONAL — click a card to expand</div>
+            <div style="font-size:13.5px; color:var(--text-soft);">build small, useful work first; add a specialist capstone only when it serves a confirmed goal</div>
           </div>
           <div style="display:flex; align-items:baseline; gap:12px; flex-wrap:wrap; margin-bottom:12px;">
             <span style="font-size:12px; font-weight:700; letter-spacing:0.12em; color:var(--accent); background:var(--accent-muted); border-radius:99px; padding:4px 12px;">{{ pfCoreLabel }}</span>
@@ -659,7 +659,7 @@
                         </div>
                       </div>
                     </sc-if>
-                    <div><strong>Why it earns points:</strong> {{ p.why }}</div>
+                    <div><strong>Why it matters:</strong> {{ p.why }}</div>
                     <sc-if value="{{ p.hasSources }}" hint-placeholder-val="{{ true }}">
                       <div style="display:flex; flex-wrap:wrap; gap:6px; align-items:baseline;">
                         <strong style="font-size:13px;">Sources:</strong>
@@ -1366,200 +1366,130 @@ class Component extends DCLogic {
       studyAbroad: {
         meta: {
           title: 'Study Abroad Plan',
-          kicker: 'Personal strategy · mid 2026 → 2028',
-          headline: 'China year & the funded master’s',
-          tagline: 'Three scholarship routes into China, a three-tier master’s ladder after, and one action plan holding it all together.',
-          nextDeadline: 'EMAI practice window · 15 Nov – 20 Dec 2026, then CSC/CIS embassy window Oct–Jan'
+          kicker: 'Current-cycle attempt · 2 Dec 2026 onward',
+          headline: 'Erasmus first; China language in parallel',
+          tagline: 'Try both current application routes without IELTS or HSK certificates. Verify each programme’s rules and deadline before submission; do not treat an exemption or missing-certificate allowance as approved.',
+          nextDeadline: 'Verify current-cycle deadlines and missing-certificate rules for each target programme'
         },
         legend: [
-          { tone: 'primary', text: 'Preferred route A · Primary tier 1' },
-          { tone: 'backup', text: 'Backup — route B · tier 2' },
-          { tone: 'fallback', text: 'Fallback — route C · tier 3' }
+          { tone: 'primary', text: 'Priority · Erasmus application' },
+          { tone: 'backup', text: 'Parallel attempt · China language programme' },
+          { tone: 'fallback', text: 'Next cycle · dates to confirm' }
         ],
         z1: {
-          title: 'Get to China', sub: 'three parallel scholarship routes for the 2027 intake',
-          rule: 'I can apply to CSC and CIS in parallel, but may accept only one — and cannot hold two similar Chinese-government scholarships within three years.',
-          connector: 'after the China year…',
+          title: 'Application routes', sub: 'current-cycle attempt first; preserve a next-cycle path',
+          rule: 'Erasmus is the study-abroad priority. Try a China language-program application in parallel, but verify whether each route accepts an application without HSK before submitting.',
+          connector: 'if the current cycle does not work…',
           routes: [
-            { key: 'A', tone: 'primary', kicker: 'ROUTE A', badge: 'Preferred', badgeSolid: true,
-              title: 'CSC Type A · General Scholar',
-              subtitle: '1-year Chinese language program · via Chinese Embassy · up to 2 universities',
-              chips: [ { text: 'Target HSK 3', tone: 'primary' }, { text: 'No CSCA needed', tone: 'good' } ],
+            { key: 'A', tone: 'primary', kicker: 'PRIORITY', badge: 'Erasmus', badgeSolid: true,
+              title: 'Erasmus application · current cycle',
+              subtitle: 'Apply now if the official deadline and application rules still allow it.',
+              chips: [ { text: 'No IELTS certificate yet', tone: 'primary' }, { text: 'Request exemption', tone: 'good' } ],
               rows: [
-                { lead: 'Apply through:', text: 'the Chinese Embassy in Myanmar, listing two universities.' },
-                { lead: 'Language bar:', text: 'build a Chinese foundation, target HSK 3 — but verify per university: pure language programs may waive HSK entirely.' },
-                { lead: 'Why preferred:', text: 'lowest exam burden, embassy channel, and a language year fits both master’s branches.' },
-                { callout: 'warn', lead: 'To verify:', text: 'confirm with the Chinese Embassy whether holding a CSC language scholarship affects later CSC master’s eligibility — rules vary by cycle.' }
+                { lead: 'First action:', text: 'request an official UoPeople English-medium-of-instruction letter, then ask each target programme whether it can exempt IELTS for this cycle.' },
+                { lead: 'Submit only if:', text: 'the official application process permits a pending or alternative English-evidence request and the deadline is still open.' },
+                { lead: 'Priority:', text: 'Erasmus remains the first study-abroad choice; Data/AI work supports readiness but does not itself establish admission eligibility.' },
+                { callout: 'warn', lead: 'Not yet confirmed:', text: 'programme-specific deadlines, English waiver rules, academic-credit requirements, and whether missing evidence can be supplied later.' }
               ], detailKey: 'A', tiers: [1, 2] },
-            { key: 'B', tone: 'backup', kicker: 'ROUTE B', badge: 'Backup', badgeSolid: false,
-              title: 'CIS · Confucius Institute Scholarship',
-              subtitle: '1-year Chinese language program · via Fuxing Confucius School recommendation',
-              chips: [ { text: 'HSK 3 ≥ 210', tone: 'backup' }, { text: 'HSKK Basic', tone: 'backup' }, { text: 'No CSCA needed', tone: 'good' } ],
+            { key: 'B', tone: 'backup', kicker: 'PARALLEL', badge: 'China language', badgeSolid: false,
+              title: 'China language-program application',
+              subtitle: 'Try the current route if its official process accepts an application without HSK.',
+              chips: [ { text: 'No HSK certificate yet', tone: 'backup' }, { text: 'Chinese for familiarity', tone: 'good' } ],
               rows: [
-                { lead: 'Apply through:', text: 'a recommendation letter from Fuxing Confucius School.' },
-                { lead: 'Hard requirement:', text: 'HSK 3 with a minimum score of 210, plus HSKK Basic — no waivers here.' },
-                { lead: 'Role:', text: 'runs in parallel with Route A as insurance; same language-year outcome. Note: CIS excludes those who received a similar scholarship within three years.' }
-              ], detailKey: 'B', tiers: [1, 2] },
-            { key: 'C', tone: 'fallback', kicker: 'ROUTE C', badge: 'Fallback', badgeSolid: false,
-              title: 'CSC Type B · Bachelor of AI',
-              subtitle: 'Full degree at Kunming University · against my preference',
-              chips: [ { text: 'HSK 4', tone: 'fallback' }, { text: 'CSCA required — Route C only', tone: 'fallback', solid: true } ],
+                { lead: 'First action:', text: 'confirm the chosen scholarship and university allow a no-HSK application or accept HSK evidence later.' },
+                { lead: 'Language goal:', text: 'learn Chinese for familiarity; no HSK target, exam booking, or exam-prep deadline is set.' },
+                { lead: 'Role:', text: 'a parallel attempt, not a reason to delay the Erasmus application or degree completion.' },
+                { callout: 'warn', lead: 'Not yet confirmed:', text: 'the current intake, eligibility, application deadline, and whether HSK is mandatory.' }
+              ], detailKey: 'B', tiers: [2] },
+            { key: 'C', tone: 'fallback', kicker: 'NEXT CYCLE', badge: 'Conditional', badgeSolid: false,
+              title: 'Reassess after current-cycle outcomes',
+              subtitle: 'Keep Erasmus first; reconsider China using confirmed rules and your decision.',
+              chips: [ { text: 'Dates TBD', tone: 'fallback' }, { text: 'Review after Feb–Mar 2027', tone: 'fallback' } ],
               rows: [
-                { lead: 'CSCA subjects:', text: 'STEM Chinese, Math and Physics likely compulsory — confirm Chemistry with Kunming University.' },
-                { lead: 'CSCA mechanics:', text: 'scores valid 2 years, unlimited retakes.' },
-                { lead: 'Trade-off:', text: 'heaviest exam load and a 4-year commitment — but the Kunming degree itself is a China-recognised credential.' }
-              ], detailKey: 'C', tiers: [2] }
+                { lead: 'If unsuccessful or ineligible:', text: 'record why, confirm next-cycle dates from official programme pages, and update the application checklist.' },
+                { lead: 'Tests:', text: 'consider IELTS or HSK only if a target route requires it, an exemption is declined, and you choose to proceed.' },
+                { callout: 'warn', lead: 'No assumed dates:', text: 'do not reuse the old July 2026–2028 timeline as a confirmed application calendar.' }
+              ], detailKey: 'C', tiers: [3] }
           ]
         },
         z2: {
-          title: 'Master’s priority ladder', sub: 'three ranked tiers · click a tier to expand',
+          title: 'Study-abroad priority', sub: 'Erasmus first; China language in parallel; next cycle only after review',
           tiers: [
             { n: 1, key: 'T1', tone: 'primary', kicker: 'TIER 1', badge: 'Primary', badgeSolid: true,
-              title: 'Erasmus Mundus Joint Master’s — EU',
-              subtitle: 'AI / machine learning / data science tracks · promoted above China',
-              chips: [ { text: '✓ UoP BSc is the qualifying credential', tone: 'good' }, { text: 'IELTS / TOEFL', tone: 'primary' }, { text: 'GRE + portfolio only if asked', tone: 'primary' } ],
+              title: 'Erasmus · current application attempt',
+              subtitle: 'Target Data/AI programmes; confirm each programme and intake.',
+              chips: [ { text: 'Degree/credits to verify', tone: 'good' }, { text: 'English exemption requested', tone: 'primary' }, { text: 'No certificate claimed', tone: 'primary' } ],
               rows: [
-                { callout: 'good', lead: 'Key advantage:', text: 'the online UoPeople CS degree is recognised in its awarding country (US-accredited), so here it is the actual qualifying credential — the opposite of the China case, where it gets demoted to a mere attachment.' },
-                { lead: 'Eligibility:', text: 'bachelor’s recognised in awarding country — UoP likely qualifies, but confirm per program by emailing coordinators.' },
-                { lead: 'Prep:', text: 'IELTS or TOEFL almost always required; GRE and portfolio only if a specific program asks, not by default.' },
-                { lead: 'Timeline:', text: '2027 practice attempt → 2028 serious attempt, GPA improvement in progress.' }
+                { callout: 'good', lead: 'Current choice:', text: 'try the current available cycle while treating the result as uncertain; Erasmus is the priority if both routes are possible.' },
+                { lead: 'Academic gate:', text: 'confirm the exact degree, credit, transcript, and programme-fit rules with each consortium. UoPeople completion is expected around February 2027, based on your current estimate.' },
+                { lead: 'English evidence:', text: 'ask UoPeople for proof that instruction is in English, then request an exemption directly from each Erasmus programme. Approval is not assumed.' },
+                { lead: 'Next cycle:', text: 'if this attempt fails, use the next available cycle after checking its published dates and refreshing the application materials.' }
               ], detailKey: 'T1' },
-            { n: 2, key: 'T2', tone: 'backup', kicker: 'TIER 2', badge: 'Backup — heavily constrained', badgeSolid: false,
-              title: 'Master’s in China',
-              subtitle: 'constrained — one blocker to clear: program fit',
-              chips: [ { text: 'Blocker · fit', tone: 'risk' } ],
+            { n: 2, key: 'T2', tone: 'backup', kicker: 'TIER 2', badge: 'Parallel attempt', badgeSolid: false,
+              title: 'China · language programme',
+              subtitle: 'A parallel application attempt, with Chinese studied for familiarity.',
+              chips: [ { text: 'No HSK certificate claimed', tone: 'backup' }, { text: 'Current rules to verify', tone: 'risk' } ],
               rows: [
-                { callout: 'risk', lead: 'The blocker — fit:', text: 'even with the Dagon BA English as the recognised degree plus UoP CS and a portfolio as evidence, admission is only realistic at accepting-tier universities (mid-tier, English-taught, cross-field-friendly) — closed at top technical programs.' }
+                { callout: 'risk', lead: 'Application gate:', text: 'verify the selected scholarship and university allow an application without HSK or permit later evidence. Do not book an HSK exam in this plan.' },
+                { lead: 'Purpose:', text: 'language exposure and familiarity; this is not currently a commitment to a China master’s or undergraduate degree.' }
               ], detailKey: 'T2' },
-            { n: 3, key: 'T3', tone: 'fallback', kicker: 'TIER 3', badge: 'Fallback', badgeSolid: false,
-              title: 'Other Western full scholarships',
-              subtitle: 'Myanmar-eligible funded master’s routes outside Erasmus',
-              chips: [ { text: 'DAAD', tone: 'fallback' }, { text: 'SI SISGP', tone: 'fallback' }, { text: 'Chevening', tone: 'fallback' }, { text: 'Australia Awards', tone: 'fallback' }, { text: 'Swiss Excellence', tone: 'fallback' } ],
-              rows: [],
-              mini: [
-                { name: 'DAAD', region: 'Germany', text: 'Strong AI research; tuition-free public universities. EPOS / STEM study scholarships for developing countries — Myanmar eligible.', det: 'F1' },
-                { name: 'SI SISGP', region: 'Sweden', text: 'Full tuition + monthly stipend + travel grant; Myanmar listed. Needs documented work & leadership experience, and prior admission to an eligible master’s. Deadline ~late February.', det: 'F2' },
-                { name: 'Chevening', region: 'UK', text: 'Fully funded 1-year master’s; Myanmar has its own program. Needs ~2 years work experience + leadership. Opens ~Aug–Sep, closes Nov.', det: 'F3' },
-                { name: 'Australia Awards', region: 'Myanmar', text: 'Open and Myanmar-eligible.', caveat: '2027 priority fields are water security, climate, gender & disability inclusion, transnational crime — AI/CS is a weak fit unless I pivot field.', det: 'F4' },
-                { name: 'Swiss Government Excellence', region: 'CH', text: 'Research-oriented master’s funding — optional extra.' }
+            { n: 3, key: 'T3', tone: 'fallback', kicker: 'NEXT CYCLE', badge: 'Reassess', badgeSolid: false,
+              title: 'Next available Erasmus/Data/AI cycle',
+              subtitle: 'Only schedule after current results and official dates are known.',
+              chips: [ { text: 'Erasmus remains priority', tone: 'fallback' }, { text: 'Dates not yet verified', tone: 'risk' } ],
+              rows: [
+                { lead: 'If current attempt is unsuccessful:', text: 'review feedback and eligibility, update the Data/AI evidence, and apply in the next cycle you choose.' },
+                { lead: 'Other programmes:', text: 'compare only after confirming fit, eligibility, English evidence, funding, and deadlines from official sources.' }
               ] }
           ]
         },
         z3: {
-          title: 'Action plan', sub: 'July 2026 → 2028 · seven phases',
+          title: 'Action plan', sub: 'Current-cycle attempt → February 2027 degree target → March review',
           phases: [
-            { n: 0, name: 'Decide now', window: 'Jul 2026', now: true, win: [6, 7], items: [
-              { id: 'p0a', label: 'Choose CIS vs CSC for the language year', how: 'CIS keeps CSC free for a possible China master’s later — pick CIS if the China master’s stays a real backup.' },
-              { id: 'p0b', label: 'Lock the overall plan: Erasmus primary, China backup, Western fallback' }
+            { n: 0, name: 'Verify and try the current cycle', window: 'Dec 2026', now: true, win: [11, 11], items: [
+              { id: 'ab26-deadlines', label: 'Verify current deadlines and no-certificate rules for every Erasmus and China language application', how: 'Use the official programme or scholarship page and record the URL, intake, deadline, and whether missing evidence may be supplied later.' },
+              { id: 'ab26-english-proof', label: 'Request UoPeople English-medium evidence and ask Erasmus programmes for an IELTS exemption', how: 'The request is pending until each programme confirms in writing. Do not mark the English requirement complete based on the request alone.' },
+              { id: 'ab26-submit-erasmus', label: 'Submit the current Erasmus application if the official deadline and rules allow it', how: 'Erasmus is the priority. Do not claim an IELTS certificate; disclose pending English evidence and follow the programme’s instructions.' },
+              { id: 'ab26-submit-china', label: 'Try the current China language-program application if it accepts an application without HSK', how: 'Confirm the exact scholarship and university requirements first. If HSK is mandatory, record the blocker rather than assuming a waiver.' }
             ]},
-            { n: 1, name: 'Build the foundation', window: 'Jul – Dec 2026', win: [6, 11], items: [
-              { id: 'p1g', label: 'Ask Fuxing / the test centre whether I will sit old HSK or new HSK 3.0 — before buying any materials', how: 'HSK 3.0 launched July 2026; old and new exams both run to Dec 2026 and their word lists differ heavily. The answer decides which materials to buy.' },
-              { id: 'p1a', label: 'Reach HSK 3 (210+) and pass the matching speaking test', how: 'Study via the CLEC hub chinese.cn, register for the official HSK and speaking tests on chinesetest.cn, sit them before year end.' },
-              { id: 'p1h', label: 'Register for IELTS Ready free tier and take the mini mock for a baseline band', how: 'British Council IELTS Ready gives an AI-scored mini mock and band estimate for free.' },
-              { id: 'p1b', label: 'Sit IELTS or TOEFL', how: 'Book early; needed for both Erasmus and the Western fallbacks.' },
-              { id: 'p1i', label: 'Enrol (audit) in Coursera “Chinese for HSK 3”; subscribe to Chinese Zero to Hero and Lazy Chinese', how: 'Audit is free — I need the HSK score, not the certificate. The two channels cover structured HSK lessons and pure listening input.' },
-              { id: 'p1c', label: 'Improve UoP GPA, stay on track to graduate early 2027', how: 'Retake World Literature, Operating Systems 1, and Global Ethics.' },
-              { id: 'p1d', label: 'Sort out the Dagon BA English status', how: 'Confirm enrolment or completion — it is the recognised degree for the China backup.' },
-              { id: 'p1e', label: 'Build the portfolio and clean up GitHub', how: 'Feature n8n automation, AI agents, and Three.js projects.' },
-              { id: 'p1f', label: 'Shortlist Erasmus AI programs, email coordinators about UoP eligibility', how: 'Use the Erasmus Mundus Catalogue, ask each program directly.' },
-              { id: 'p1j', label: 'Map UoP transcript against EMAI’s three ECTS buckets (maths / programming / computing science)', how: 'EMAI needs 12 ECTS each in mathematics, programming, and computing science on top of a 180-ECTS STEM degree. Identify any gap early.' },
-              { id: 'p1k', label: 'Build relationships with 1–2 UoP instructors now', how: 'EMAI prefers ACADEMIC recommendation letters, and online study makes this harder — start early.' },
-              { id: 'p1l', label: 'Remove GRE from priority prep until a specific program requires it', how: 'EMAI does not require the GRE. Only revisit if a different shortlisted program asks.' }
+            { n: 1, name: 'Finish the degree and build freelance evidence', window: 'Dec 2026 – Feb 2027', win: [11, 13], items: [
+              { id: 'ab27-degree', label: 'Complete the remaining 3 UoPeople credits; target completion around February 2027', how: 'This is the completion estimate you supplied. Update the target if the academic schedule changes.' },
+              { id: 'ab27-transcript', label: 'Request an updated transcript and confirm the degree/credit requirements with shortlisted programmes', how: 'A Learning Guide chapter or portfolio project is not automatically an accredited course credit.' },
+              { id: 'ab27-chinese', label: 'Keep Chinese study at a familiarity level without HSK exam preparation', how: 'No score target or test date is set. Prioritize everyday listening, reading, and basic communication.' },
+              { id: 'ab27-outcomes', label: 'Track current-cycle application responses and any request for additional evidence' }
             ]},
-            { n: 2, name: 'Practice application cycle', window: 'Oct 2026 – Jan 2027', win: [9, 12], items: [
-              { id: 'p2a', label: 'Submit Erasmus Mundus applications for 2027 intake — the practice run' },
-              { id: 'p2b', label: 'Prepare China language-program documents', how: 'Request the Fuxing recommendation letter, gather HSK/HSKK score reports and passport scans.' }
+            { n: 2, name: 'Three-month review', window: 'Mar 2027', win: [14, 14], items: [
+              { id: 'ab27-review', label: 'Review Erasmus and China outcomes, degree status, freelance traction, and available time', how: 'Your stated 40-hour weekly capacity applies for the three months from 2 December 2026. Replan workload after this checkpoint.' },
+              { id: 'ab27-next-cycle', label: 'If needed, choose the next application cycle after checking official dates and requirements', how: 'Keep Erasmus first. Continue China in parallel only if you still choose it; consider a test only if required, an exemption is declined, and you decide to sit it.' }
             ]},
-            { n: 3, name: 'Language scholarship & graduation', window: 'Feb – May 2027', win: [13, 16], items: [
-              { id: 'p3a', label: 'Apply for CIS and/or CSC Type A via the embassy, for Sept 2027 start', how: 'CIS opens around 1 March on cis.chinese.cn.' },
-              { id: 'p3b', label: 'Graduate from UoP, collect the degree and transcripts' },
-              { id: 'p3c', label: 'Track language scholarship results', how: 'Results are released about 3 months before the program starts.' }
-            ]},
-            { n: 4, name: 'China language year', window: 'Sept 2027', win: [20, 20], items: [
-              { id: 'p4a', label: 'Start the one-year language program if selected — and join my girlfriend' },
-              { id: 'p4b', label: 'Keep building the portfolio; sit the GRE only if a target Erasmus program requires it' }
-            ]},
-            { n: 5, name: 'Serious master’s cycle', window: 'Oct 2027 – Jan 2028', win: [21, 24], items: [
-              { id: 'p5a', label: 'Submit Erasmus Mundus for 2028 intake — the serious attempt', how: 'With improved GPA and degree in hand.' },
-              { id: 'p5b', label: 'Apply to fallbacks', how: 'Chevening (Aug–Nov 2027), DAAD, SISGP (Feb 2028), Australia Awards (Apr 2028 — only if pivoting field).' }
-            ]},
-            { n: 6, name: 'Decide & enrol', window: '2028', win: [24, 35], items: [
-              { id: 'p6a', label: 'Compare offers, accept one, complete visa and enrolment' }
+            { n: 3, name: 'Next application cycle', window: 'Dates to confirm after review', items: [
+              { id: 'ab-next-cycle-submit', label: 'Prepare the next Erasmus-first application cycle using verified dates and updated evidence' },
+              { id: 'ab-next-cycle-china', label: 'Reassess the China language route and its HSK rules before deciding whether to apply again' }
             ]}
           ],
           learning: { tabs: [
-            { label: 'Chinese / HSK', blocks: [
-              { t: 'callout', tone: 'warn', lead: 'HSK 3.0 launched July 2026.', text: 'Old and new exams both run July to Dec 2026. The old “HSKK Basic” is replaced by level-matched speaking tests, so HSK 3 now pairs with “HSK 3 口语”. Old HSK 2.0 vocabulary lists differ from the new standard by 36 to 60 percent at levels 1 to 4. ACTION: ask Fuxing / my test centre which version I will sit before buying materials.' },
-              { t: 'heading', text: 'Official & registration' },
+            { label: 'Chinese familiarity', blocks: [
+              { t: 'callout', tone: 'accent', lead: 'No HSK target or exam booking.', text: 'Learn Chinese for familiarity and everyday communication. The China language-program application is a separate decision: verify the current scholarship and university rules before submitting without HSK.' },
+              { t: 'heading', text: 'Language and programme information' },
               { t: 'links', items: [
-                { label: 'Chinese Test Service', desc: 'Official HSK / HSKK registration and test dates.', url: 'https://www.chinesetest.cn' },
-                { label: 'CLEC hub — chinese.cn', desc: 'Official Chinese language body.', url: 'https://www.chinese.cn' } ] },
-              { t: 'heading', text: 'Textbooks & grammar' },
+                { label: 'CLEC hub — chinese.cn', desc: 'Chinese language and programme information.', url: 'https://www.chinese.cn' },
+                { label: 'Chinese Test Service', desc: 'Consult only if a target programme confirms an HSK requirement.', url: 'https://www.chinesetest.cn' } ] },
+              { t: 'heading', text: 'Beginner listening, reading, and reference' },
               { t: 'links', items: [
-                { label: 'HSK Standard Course 3', desc: 'The grammar spine — 20 lessons, 600 words, HSK 3 aligned.' },
-                { label: 'New Practical Chinese Reader', desc: 'Broader grammar coverage.' },
-                { label: 'Free new HSK 3.0 books & audio', desc: 'baulchino.com collection for the 2026 standard.', url: 'https://www.baulchino.com/new-hsk-books-2026' } ] },
-              { t: 'heading', text: 'Vocabulary & drilling' },
-              { t: 'links', items: [
-                { label: 'Anki', desc: 'With a community HSK 3.0 deck — free on desktop / Android.', url: 'https://apps.ankiweb.net' },
-                { label: 'Pleco', desc: 'Essential dictionary lookup.', url: 'https://www.pleco.com' } ] },
-              { t: 'heading', text: 'Reading & listening apps' },
-              { t: 'links', items: [
-                { label: 'The Chairman’s Bao', desc: 'News graded by HSK level; free tier.', url: 'https://www.thechairmansbao.com' },
-                { label: 'Du Chinese', desc: 'Graded reading, tap for definitions.', url: 'https://www.duchinese.net' },
-                { label: 'HelloChinese', desc: 'Best free app for absolute beginners, HSK 1–2.', url: 'https://www.hellochinese.cc' } ] },
-              { t: 'heading', text: 'YouTube channels', sub: 'Free, and the main way to protect daily listening time' },
-              { t: 'sub', text: 'Structured / HSK-aligned' },
-              { t: 'links', items: [
-                { label: 'Chinese Zero to Hero', desc: 'Lessons mapped directly to HSK levels — the most complete free HSK curriculum on YouTube. Best single channel for my HSK 3 goal.' },
-                { label: 'Yoyo Chinese', desc: '1,000+ lessons, step-by-step curriculum, strong pronunciation and tone work.' },
-                { label: 'Everyday Chinese', desc: 'Dedicated HSK1–HSK4 playlists, plus grammar and vocabulary summaries.' },
-                { label: 'Litao Chinese', desc: 'HSK-aligned; explains character structure and stroke order — easier than rote memorising.' } ] },
-              { t: 'sub', text: 'Comprehensible input (listening)' },
-              { t: 'links', items: [
-                { label: 'Lazy Chinese', desc: 'Pure comprehensible input — stories entirely in Chinese at slow, clear speed. Start here for listening.' },
-                { label: 'Mandarin Click', desc: 'Slow, clear beginner videos with visuals; “Slow Chinese Stories” and HSK1 playlists are the entry point.' },
-                { label: 'Mandarin Corner', desc: 'Real street interviews with dual subtitles and HSK level indicators; also a video for every HSK 1–6 vocabulary word.' },
-                { label: 'ChinesePod', desc: 'Free video lessons with more natural dialogue than textbook audio.' } ] },
-              { t: 'sub', text: 'Exam-specific' },
-              { t: 'links', items: [
-                { label: 'Culture Yard HSK', desc: 'HSK prep classes and mock test practice, levels 1–5.' } ] },
-              { t: 'note', lead: 'Note:', text: 'Watch on the phone during commutes and downtime. Listening is roughly half the HSK score, so passive listening time is not wasted time.' },
-              { t: 'heading', text: 'Online courses — Coursera, Peking University HSK track' },
-              { t: 'links', items: [
-                { label: 'HSK Test Preparation Specialization', desc: '4-course sequence.', url: 'https://www.coursera.org/specializations/hsk-learn-chinese' },
-                { label: 'Chinese for HSK 1', desc: '30 lectures, 150+ words, ~50 grammar points, quizzes and test papers.', url: 'https://www.coursera.org/learn/hsk-1' },
-                { label: 'Chinese for HSK 3 — my target level', desc: '10 weeks: 6 weeks vocabulary and grammar through dialogues, then 4 weeks exercises and test strategy.', url: 'https://www.coursera.org/learn/hsk-3' },
-                { label: 'Chinese for Beginners', desc: 'ABC phonetics and daily expressions, speaking-focused, no characters.', url: 'https://www.coursera.org/learn/learn-chinese' },
-                { label: 'Chinese Characters for Beginners', desc: 'Strokes, stroke order, character building.', url: 'https://www.coursera.org/learn/hanzi' },
-                { label: 'Class Central — Peking University', desc: 'Find more free Chinese courses from Peking, Tsinghua, CUHK.', url: 'https://www.classcentral.com/university/peking-university' } ] },
-              { t: 'note', lead: 'Funding:', text: 'Coursera can be audited free (video lectures and readings). Certificates cost money, but I only need the HSK score, not a certificate. Financial Aid exists if I ever want one.' },
-              { t: 'callout', tone: 'warn', lead: 'Caveat:', text: 'These Coursera courses are built on the OLD HSK 2.0 standard. Grammar and structure still transfer, but vocabulary differs from HSK 3.0 by 36 to 60 percent at levels 1 to 4. Use them for grammar and sequencing; take vocabulary from HSK 3.0 word lists.' },
-              { t: 'note', lead: 'Study rhythm:', text: 'Listening is roughly half the score, so protect daily listening time. A workable daily split: 30 min listening, 30 min vocabulary and grammar, 20 min reading, plus timed practice sections twice a week.' }
+                { label: 'HelloChinese', desc: 'Beginner-friendly Mandarin practice.', url: 'https://www.hellochinese.cc' },
+                { label: 'Du Chinese', desc: 'Graded reading with tap-for-definition support.', url: 'https://www.duchinese.net' },
+                { label: 'Lazy Chinese', desc: 'Slow, comprehensible listening input.' },
+                { label: 'Pleco', desc: 'Dictionary and character reference.', url: 'https://www.pleco.com' } ] },
+              { t: 'note', lead: 'Study rhythm:', text: 'Keep this light and sustainable alongside degree completion, freelance work, and applications. Choose listening or reading when time allows; no hours-per-week commitment is set.' }
             ]},
-            { label: 'IELTS', blocks: [
-              { t: 'heading', text: 'Official practice' },
+            { label: 'English exemption', blocks: [
+              { t: 'callout', tone: 'accent', lead: 'No IELTS exam is scheduled.', text: 'Request UoPeople evidence that instruction is in English and ask each Erasmus programme whether it accepts this evidence instead of IELTS for the current cycle.' },
+              { t: 'heading', text: 'Request and verify' },
               { t: 'links', items: [
-                { label: 'IELTS Ready — British Council', desc: 'Free tier: mini mock with AI feedback and band estimate, two full mock tests with model answers, guided modules, webinars. Booking with British Council unlocks Premium with 40 full practice tests.', url: 'https://takeielts.britishcouncil.org/take-ielts/prepare/ielts-ready' },
-                { label: 'Free official practice tests', desc: 'All four sections.', url: 'https://takeielts.britishcouncil.org/take-ielts/prepare/free-ielts-english-practice-tests' },
-                { label: 'IDP IELTS Prepare', desc: 'Free videos, podcasts, practice tests.', url: 'https://ielts.idp.com/prepare' },
-                { label: 'Official IELTS preparation hub', desc: '', url: 'https://ielts.org/take-a-test/preparation-resources' },
-                { label: 'IELTS Online Tests', desc: 'Free mocks with band scoring.', url: 'https://ieltsonlinetests.com' },
-                { label: 'Cambridge IELTS book series', desc: 'Retired real tests — the gold standard for practice.' } ] },
-              { t: 'heading', text: 'YouTube channels' },
-              { t: 'links', items: [
-                { label: 'IELTS Liz', desc: 'The most trusted free IELTS channel — strongest on Writing Task 2 structure and Speaking answers.' },
-                { label: 'IELTS Advantage', desc: 'Detailed band-9 writing breakdowns and essay structures.' },
-                { label: 'E2 IELTS', desc: 'Full lessons and live classes across all four sections, clear strategy per question type.' },
-                { label: 'Write to Top / AcademicEnglishHelp', desc: 'Writing-focused — for pushing the writing band up.' },
-                { label: 'British Council official channel', desc: 'Real speaking test footage and examiner explanations.' } ] },
-              { t: 'note', lead: 'Note:', text: 'Speaking and Writing are where bands are lost. Reading and Listening improve with timed practice alone, so spend YouTube time on Writing and Speaking.' },
-              { t: 'heading', text: 'Online courses' },
-              { t: 'links', items: [
-                { label: 'Understanding IELTS — FutureLearn', desc: 'British Council’s official free course.', url: 'https://www.futurelearn.com/courses/understanding-ielts-techniques' },
-                { label: 'Coursera IELTS prep courses', desc: 'Auditable free.', url: 'https://www.coursera.org/courses?query=ielts' },
-                { label: 'Class Central', desc: 'Free alternatives.', url: 'https://www.classcentral.com' } ] },
-              { t: 'note', lead: 'Practice:', text: 'Take mocks under timed exam conditions and review every wrong answer for cause (vocabulary gap, question-type misread, or timing). Untimed, unreviewed practice teaches very little.' }
+                { label: 'Erasmus Mundus student page', desc: 'Use each consortium’s own current admission requirements.', url: 'https://erasmus-plus.ec.europa.eu/opportunities/opportunities-for-individuals/students/erasmus-mundus-joint-masters' },
+                { label: 'Erasmus Mundus Catalogue', desc: 'Identify and verify target programmes.', url: 'https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en' },
+                { label: 'EMAI access & admission', desc: 'Check the current programme requirements directly.', url: 'https://www.upf.edu/web/emai/access-admission' } ] },
+              { t: 'note', lead: 'If declined:', text: 'Record the programme’s written response. Decide later whether a test is necessary and worth sitting; no test date is assumed.' }
             ]},
             { label: 'Scholarship docs', blocks: [
               { t: 'links', items: [
@@ -1586,11 +1516,10 @@ class Component extends DCLogic {
             ]}
           ]},
           resourcesHub: [
-            { title: 'China language & scholarships', links: [
+            { title: 'China language-program research', links: [
               { label: 'campuschina.org — CSC portal', url: 'https://www.campuschina.org' },
               { label: 'cis.chinese.cn — CIS applications', url: 'https://cis.chinese.cn' },
-              { label: 'chinese.cn — CLEC hub', url: 'https://www.chinese.cn' },
-              { label: 'csca.cn — CSCA exam', url: 'https://csca.cn' } ] },
+              { label: 'chinese.cn — CLEC hub', url: 'https://www.chinese.cn' } ] },
             { title: 'Degree recognition', links: [
               { label: 'cscse.edu.cn — CSCSE', url: 'https://www.cscse.edu.cn' },
               { label: 'chsi.com.cn/en — credential verification', url: 'https://www.chsi.com.cn/en/' } ] },
@@ -1604,57 +1533,43 @@ class Component extends DCLogic {
           ]
         },
         details: {
-          A: { tag: 'Route A · Preferred', tone: 'primary', title: 'CSC Type A — one-year language program',
-            what: 'General Scholar language route, applied through the Chinese Embassy, to 2 universities.',
-            reqs: [ 'Target HSK 3 — but a pure language program may waive HSK, so verify per university.', 'No CSCA needed.', 'To verify: confirm with the Chinese Embassy whether holding a CSC language scholarship affects later CSC master’s eligibility — rules vary by cycle.' ],
-            res: [ { label: 'CSC portal — campuschina.org', url: 'https://www.campuschina.org' }, { label: 'Chinese Embassy in Myanmar — application-receiving agency' } ] },
-          B: { tag: 'Route B · Preferred backup', tone: 'backup', title: 'CIS via Fuxing Confucius School',
-            what: 'One-year Chinese language study, recommended through the Fuxing Confucius School.',
-            reqs: [ 'HSK 3 with minimum score 210, plus HSKK Basic.', 'Age 16 to 35.', 'Reference letter from the head of the recommending institution.', 'Cannot hold two similar scholarships within 3 years.', 'Applications open around 1 March each year.' ],
-            res: [ { label: 'CIS application site — cis.chinese.cn', url: 'https://cis.chinese.cn' }, { label: 'CLEC hub — chinese.cn', url: 'https://www.chinese.cn' } ] },
-          C: { tag: 'Route C · Last resort', tone: 'fallback', title: 'CSC Type B — AI Bachelor at Kunming',
-            what: 'Full undergraduate AI degree, used only if the language routes fail.',
-            reqs: [ 'HSK 4.', 'CSCA: STEM Chinese and Math compulsory, Physics very likely — confirm Chemistry with Kunming.', 'Means restarting a 4-year bachelor, which goes against my goal.' ],
-            res: [ { label: 'CSCA official site — csca.cn', url: 'https://csca.cn' }, { label: 'CSC portal — campuschina.org', url: 'https://www.campuschina.org' } ] },
-          T1: { tag: 'Tier 1 · Primary', tone: 'primary', title: 'Erasmus Mundus AI (EMAI) — Joint Master’s',
-            what: 'EU-funded joint master’s in AI across Pompeu Fabra (Barcelona), Sapienza (Rome), Radboud (Nijmegen) and Ljubljana. Full tuition, stipend, travel, insurance. Roughly 15 full scholarships per cohort — highly competitive.',
+          A: { tag: 'Current-cycle priority · Erasmus', tone: 'primary', title: 'Erasmus application and English exemption',
+            what: 'Try the currently available Erasmus/Data/AI application cycle. Request English-medium evidence from UoPeople and ask each target programme whether it accepts that evidence in place of IELTS.',
+            reqs: [ 'Verify the official current deadline and intake.', 'Verify the exact degree, credit, English-evidence, and document requirements with each consortium.', 'Do not claim an IELTS certificate or assume an exemption until confirmed in writing.' ],
+            res: [ { label: 'Erasmus Mundus student page', url: 'https://erasmus-plus.ec.europa.eu/opportunities/opportunities-for-individuals/students/erasmus-mundus-joint-masters' }, { label: 'Erasmus Mundus Catalogue', url: 'https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en' }, { label: 'EMAI access & admission', url: 'https://www.upf.edu/web/emai/access-admission' } ] },
+          B: { tag: 'Parallel attempt · China language', tone: 'backup', title: 'China language-program application',
+            what: 'Try a language-program scholarship route in parallel if its current application rules allow submission without HSK.',
+            reqs: [ 'Confirm the exact current intake, deadline, institution, and application route.', 'Ask whether HSK is mandatory or may be supplied later; do not infer an exemption.', 'Chinese study is for familiarity: no HSK target or exam booking is set.' ],
+            res: [ { label: 'CSC portal — campuschina.org', url: 'https://www.campuschina.org' }, { label: 'CIS application site — cis.chinese.cn', url: 'https://cis.chinese.cn' }, { label: 'CLEC hub — chinese.cn', url: 'https://www.chinese.cn' } ] },
+          C: { tag: 'Conditional · next cycle', tone: 'fallback', title: 'Reassess after current-cycle outcomes',
+            what: 'If an application is unsuccessful, blocked, or already closed, use the next available cycle only after confirming its published dates and rules.',
+            reqs: [ 'Keep Erasmus first for the next application attempt.', 'Reassess China as a parallel option rather than assuming it remains the preferred route.', 'Consider IELTS or HSK only if required, an exemption is declined, and you choose to take the test.' ],
+            res: [ { label: 'Erasmus Mundus student page', url: 'https://erasmus-plus.ec.europa.eu/opportunities/opportunities-for-individuals/students/erasmus-mundus-joint-masters' }, { label: 'CSC portal — campuschina.org', url: 'https://www.campuschina.org' } ] },
+          T1: { tag: 'Priority · Erasmus', tone: 'primary', title: 'Erasmus Data/AI application',
+            what: 'A current-cycle application attempt, followed by a next-cycle attempt if needed. The specific programme, intake, and scholarship route still need confirmation.',
             reqs: [],
             blocks: [
-              { title: '1 · The hard gate — coursework credits (a portfolio cannot fix this)', rows: [
-                { lead: 'Base:', text: 'a first-cycle degree of at least 180 ECTS in ICT, engineering, physics, mathematics, statistics or equivalent — plus three minimums:' },
-                { lead: '12 ECTS mathematics:', text: 'calculus, linear algebra, logic, discrete mathematics, combinatorics, probability and statistics, information theory, graph theory, number theory.' },
-                { lead: '12 ECTS programming:', text: 'programming paradigms, algorithms, data structures.' },
-                { lead: '12 ECTS computing science / computer engineering:', text: 'cryptography, security, computer networks, computer hardware, theoretical computer science.' },
-                { callout: 'accent', lead: 'Action:', text: 'map my UoP transcript against these three buckets and identify any gap early.' }
+              { title: '1 · Verify eligibility for each programme', rows: [
+                { lead: 'Degree and credits:', text: 'compare the completed and in-progress UoPeople transcript with the programme’s current published requirements.' },
+                { lead: 'Subject mapping:', text: 'map relevant mathematics, programming, and computing/data courses only where the programme requests them.' },
+                { callout: 'accent', lead: 'Important:', text: 'Learning Guide chapters and portfolio projects show skills but do not automatically count as accredited academic credits.' }
               ]},
-              { title: '2 · What the portfolio is actually for', rows: [
-                { text: 'EMAI states that knowledge gained through informal learning or experience can be recognised as part of the entry requirements — assessed by the Admissions Committee from the submitted student portfolio.' },
-                { callout: 'good', lead: 'So:', text: 'the portfolio is the official mechanism for converting my n8n automation work, AI agent projects, and Yever analyst experience into recognised competence. It is not decoration.' }
+              { title: '2 · Request English-medium evidence', rows: [
+                { lead: 'From UoPeople:', text: 'request an official letter or document confirming that instruction is in English.' },
+                { lead: 'From each Erasmus programme:', text: 'ask whether that evidence can replace IELTS for the current cycle and whether the document can follow the application.' },
+                { callout: 'warn', lead: 'Status:', text: 'an exemption is pending until the programme confirms it; do not represent the requirement as met before then.' }
               ]},
-              { title: '3 · How candidates are ranked', rows: [
-                { lead: '1 — Academic excellence:', text: 'average grades, RANKING OF THE UNIVERSITY OF ORIGIN, type of previous degree, motivation letter and presentation video.' },
-                { lead: '2 — Practical & professional experience:', text: 'richness of extracurricular and professional activities.' },
-                { lead: '3 — Other criteria:', text: 'inclusiveness and added value.' },
-                { callout: 'warn', lead: 'Strategy:', text: 'University ranking is my weak spot with UoPeople. Experience, motivation letter, and video are where I compensate. Myanmar nationality counts toward the inclusiveness criterion.' }
-              ]},
-              { title: '4 · Required documents & hard limits', rows: [
-                { text: 'Degree certificate and full academic transcript.' },
-                { lead: 'CV:', text: 'maximum 2 pages — longer is auto-rejected.' },
-                { lead: 'Motivation letter:', text: '600–800 words — longer is AUTO-REJECTED.' },
-                { lead: 'Video:', text: 'one-minute personal introduction, under 30MB (scholarship routes only) — longer is auto-rejected.' },
-                { lead: 'Recommendations:', text: 'two letters, preferably academic (one only if self-funded).' },
-                { lead: 'Questionnaire:', text: 'EMAI Student Supplement Questionnaire — must be the current cohort’s version.' },
-                { lead: 'English:', text: 'TOEFL iBT, IELTS Academic, or Cambridge ONLY.' },
-                { lead: 'Interview:', text: 'online, if shortlisted.' },
-                { callout: 'good', lead: 'NO GRE REQUIRED.', text: 'EMAI does not require the GRE. Do not spend time on GRE prep unless a different shortlisted program specifically asks for it.' },
-                { callout: 'warn', lead: 'Deadlines by funding type:', text: 'scholarship applicants ~15 Nov – 20 Dec; tuition fee waiver ~21 Dec – 18 Mar; worldwide self-funded ~19 Mar – 5 Jun. The scholarship window is the earliest and shortest — my calendar targets NOVEMBER.' }
+              { title: '3 · Prepare the application', rows: [
+                { text: 'Use each consortium’s current checklist for transcripts, CV, references, motivation statement, video, and any scholarship-specific forms.' },
+                { lead: 'Portfolio:', text: 'show concrete Data/AI or automation work, documented methods, results, limitations, and your own contribution.' },
+                { callout: 'warn', lead: 'Do not reuse old limits or dates:', text: 'verify word counts, file limits, required documents, test policy, and deadline for the actual cohort.' }
               ]}
             ],
             res: [ { label: 'EMAI access & admission — upf.edu', url: 'https://www.upf.edu/web/emai/access-admission' }, { label: 'Erasmus Mundus student page', url: 'https://erasmus-plus.ec.europa.eu/opportunities/opportunities-for-individuals/students/erasmus-mundus-joint-masters' }, { label: 'Erasmus Mundus Catalogue — search programs', url: 'https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en' } ] },
-          T2: { tag: 'Tier 2 · Constrained backup', tone: 'backup', title: 'Master’s in China',
-            what: 'A master’s in China after the language year.',
-            reqs: [ 'The blocker (fit): even with Dagon BA English as the recognised degree plus UoP CS and portfolio as evidence, admission is realistic only at accepting-tier universities (mid-tier, English-taught, cross-field-friendly) — closed at top technical programs.' ],
-            res: [ { label: 'CSC portal — campuschina.org', url: 'https://www.campuschina.org' }, { label: 'Degree recognition — CSCSE', url: 'https://www.cscse.edu.cn' }, { label: 'Credential verification — chsi.com.cn', url: 'https://www.chsi.com.cn/en/' } ] },
+          T2: { tag: 'Parallel · China language', tone: 'backup', title: 'China language-program application',
+            what: 'A parallel application attempt for a language programme, with Chinese studied for familiarity rather than an HSK score.',
+            reqs: [ 'Verify whether the selected current-cycle route accepts an application without HSK.', 'Confirm its deadline, documents, host institution, and whether later evidence is allowed.', 'This plan does not currently include a China bachelor’s or master’s application.' ],
+            res: [ { label: 'CSC portal — campuschina.org', url: 'https://www.campuschina.org' }, { label: 'CIS application site — cis.chinese.cn', url: 'https://cis.chinese.cn' }, { label: 'CLEC hub — chinese.cn', url: 'https://www.chinese.cn' } ] },
           F1: { tag: 'Tier 3 · Fallback', tone: 'fallback', title: 'DAAD — Germany',
             what: 'AI research strength, tuition-free public universities, plus EPOS and STEM study scholarships for developing countries. Myanmar eligible.',
             reqs: [ 'EPOS / STEM tracks target developing countries — Myanmar eligible.', 'Deadlines vary per program.' ],
@@ -1674,292 +1589,193 @@ class Component extends DCLogic {
         }
       },
       // ============================================================
-      // PLAN 2 · PORTFOLIO BUILDING — targets EMAI (Erasmus Mundus
-      // Joint Master in AI: UPF Barcelona + Sapienza + Radboud +
-      // Ljubljana). NO GRE, NO portfolio document — selection is a
-      // RANKING on three criteria (AE / PX / IN below); every card
-      // carries a criterion tag. Source: upf.edu/web/emai/access-admission
+      // CAREER & FREELANCING — client work first; portfolio evidence
+      // supports future applications without assuming admission credit.
       // ============================================================
       portfolio: {
         meta: {
-          title: 'Portfolio Building Plan',
-          kicker: 'Plan 2 · Jul 2026 → Mar 2027 · one EMAI application cycle',
-          headline: 'The EMAI application engine',
-          tagline: 'EMAI requires no GRE and no portfolio document — selection is a RANKING on three criteria, and every card below carries a tag showing which one it feeds. GRE returns only if a fallback program requires it.'
+          title: 'Career & Freelancing Plan',
+          kicker: 'Career work · 2 Dec 2026 onward · review after 3 months',
+          headline: 'Freelance-first Data/AI work',
+          tagline: 'Start with small, useful data and automation services that can earn income and become portfolio evidence. Add a research-oriented Data/AI capstone only when it fits the confirmed Erasmus target and available time.'
         },
         criteria: {
-          AE: { label: 'Academic Excellence', tone: 'primary' },
-          PX: { label: 'Practical & Professional Experience', tone: 'backup' },
-          IN: { label: 'Inclusiveness & Added Value', tone: 'fallback' }
+          AE: { label: 'Data/AI skill', tone: 'primary' },
+          PX: { label: 'Freelance delivery', tone: 'backup' },
+          IN: { label: 'Application evidence', tone: 'fallback' }
         },
         narrative: {
-          text: '“A half-Chinese analyst from Myanmar builds the first serious open Burmese NLP resource, because the language is invisible to the models everyone else uses, and wants EMAI’s research training to keep doing that at scale.”',
-          caption: 'Every card in this plan must feed this one sentence. The motivation letter, the video, and the interview all draw from it.'
+          text: 'Build practical Data/AI and automation skills, use them to deliver useful freelance work, and turn selected results into clear evidence for future study applications.',
+          caption: 'Keep career deliverables useful on their own. Treat Erasmus alignment as a second benefit, not a substitute for programme eligibility.'
         },
         gate: {
           meters: [
-            { key: 'math', name: 'Mathematics · min 12 ECTS', topics: 'Calculus, linear algebra, logic, discrete maths, combinatorics, probability & statistics, information theory, graph theory, number theory.' },
-            { key: 'prog', name: 'Programming · min 12 ECTS', topics: 'Programming paradigms, algorithms, data structures.' },
-            { key: 'comp', name: 'Computing science · min 12 ECTS', topics: 'Cryptography, security, computer networks, computer hardware, theoretical computer science.' }
+            { key: 'math', name: 'Mathematics and statistics', topics: 'Map UoPeople courses to the target programme’s published topic and credit requirements.' },
+            { key: 'prog', name: 'Programming and data', topics: 'Map programming, algorithms, data structures, databases, and analytics courses where required.' },
+            { key: 'comp', name: 'Computing and AI', topics: 'Map relevant computing, systems, AI, and data courses against each programme’s current rules.' }
           ],
-          actionId: 'pfgate',
-          action: 'Build the ECTS mapping table (UoP course → US credits → ECTS equivalent at 1 credit = 2 ECTS → EMAI topic) and email emai.eu@upf.edu to confirm (a) US online bachelor eligibility and (b) the credit mapping.',
-          note: 'EMAI allows recognition of prior learning based on a submitted student portfolio — so project evidence (Zone B) can help plug a credit gap.'
+          actionId: 'career-gate-current',
+          action: 'Request programme-specific written confirmation of UoPeople degree eligibility, course-credit mapping, and English-medium evidence; keep each response with its source.',
+          note: 'Use the official transcript for academic credit. Learning Guide chapters and portfolio projects demonstrate skills but are not automatically accredited credits.'
         },
         projects: {
-          coreLabel: 'CORE — do all four',
-          coreNote: 'Mark each done with the circle — Core 1 + Core 2 unlock the Additional row.',
-          addLabel: 'ADDITIONAL — pick at most ONE',
+          coreLabel: 'CORE — practical deliverables',
+          coreNote: 'Start with one service-ready data deliverable and one automation demo; keep scope small enough to finish.',
+          addLabel: 'OPTIONAL — choose after the first deliverables',
           core: [
-            { key: 'C1', doneId: 'pfp1', code: 'CORE 1 · FLAGSHIP', flag: 'HIGHEST PRIORITY IN THE PLAN', crits: ['PX', 'IN'],
-              name: 'Burmese Translator',
-              what: 'Take Meta’s NLLB-200 translation model, which handles Burmese badly, and make it measurably better at Burmese → English. Publish the model, the numbers, and the write-up.',
+            { key: 'C1', doneId: 'career-project-data', code: 'CORE 1 · SERVICE SAMPLE', flag: 'START HERE', crits: ['PX', 'AE'],
+              name: 'Data cleanup and reporting sample',
+              what: 'Create a small, reproducible data workflow that demonstrates a service you could offer to a client: clean data, answer a concrete question, and communicate the result.',
               work: [
-                'Pull the FLORES-200 benchmark (Burmese = mya_Mymr) as a standard test set.',
-                'Run NLLB-200-600M-distilled unchanged on it. Record chrF++ and COMET. This is the baseline — a result with no baseline is not a result.',
-                'Assemble training data: Asian Language Treebank parallel sentences, plus cleaned Burmese Wikipedia and open news. Document the cleaning.',
-                'Fine-tune with LoRA (runs on a free Colab GPU). Train 2–3 data variants.',
-                'Re-evaluate. Report gains, failures, and where it got worse.',
-                'Hand-analyse 50 sentences. Categorise failures: named entities, honorifics, verb-final word order, numbers. This step turns engineering into research.'
+                'Choose a public or synthetic dataset and define one real user/client question.',
+                'Clean and validate the data with Python/pandas or SQL; make assumptions visible.',
+                'Produce a concise analysis, useful chart or dashboard, and a short explanation of limitations.',
+                'Publish a clean repository with setup steps, reproducible inputs, and a before/after example.',
+                'Turn the result into a one-page service description and use it in freelance outreach.'
               ],
-              why: 'Practical Experience + Inclusiveness. No other EMAI applicant is doing this.',
+              why: 'Demonstrates a small, sellable data service while creating concrete evidence of analytical skill.',
               sources: [
-                { label: 'facebookresearch/flores', url: 'https://github.com/facebookresearch/flores' },
-                { label: 'HF transformers + peft', url: 'https://huggingface.co/docs/peft' },
-                { label: 'NICT Asian Language Treebank', url: 'https://www2.nict.go.jp/astrec-att/member/mutiyama/ALT/' },
-                { label: 'sacrebleu', url: 'https://github.com/mjpost/sacrebleu' },
-                { label: 'unbabel-comet', url: 'https://github.com/Unbabel/COMET' }
+                { label: 'Learning Guide — Data track', url: '../Learning%20Guide/05-data/README.md' },
+                { label: 'Python Data Science Handbook', url: 'https://jakevdp.github.io/PythonDataScienceHandbook/' }
               ],
-              output: 'GitHub repo, Hugging Face model card, 4–8 page arXiv preprint or a low-resource NLP workshop submission (LoResLM, WiNLP, ACL SRW).',
-              scope: 'SCOPE CUT FOR 2026 — baseline + one LoRA fine-tune + error analysis only. The full paper lands early 2027, after the deadline. Presented in the December application as work in progress WITH REAL BASELINE NUMBERS — still more than most applicants have.',
-              time: '10–12 weeks' },
-            { key: 'C2', doneId: 'pfp2', code: 'CORE 2', crits: ['AE'],
-              name: 'Burmese Mini-GPT',
-              what: 'Write a small language model from scratch in PyTorch — no Hugging Face, no pre-built layers — and train it on Burmese text. It will be small and it will not be good. That is fine: the point is that you built every piece. It is NOT a tutorial clone, because it contains a real unsolved problem: Burmese writing has no spaces between words, so no English tokenizer works on it.',
+              output: 'A reproducible public-safe repository, one clear dashboard/report, and a freelance service sample.',
+              scope: 'Use public or synthetic data unless you have explicit permission to share client data.',
+              time: 'First deliverable · scope to fit the current three-month window' },
+            { key: 'C2', doneId: 'career-project-automation', code: 'CORE 2 · AUTOMATION DEMO', crits: ['PX', 'AE'],
+              name: 'n8n data and workflow automation',
+              what: 'Build a safe demonstration workflow that moves information between an API or form, a data store, and a useful report or notification.',
               work: [
-                'THE TOKENIZER QUESTION. Build three Burmese tokenizers and compare them: character-level, a SentencePiece BPE model you train yourself, and a syllable-based one using Burmese script rules. Measure compression ratio (tokens per sentence) and downstream training quality. Report which wins.',
-                'THE MODEL. Implement by hand: token embeddings, positional encoding, scaled dot-product attention, multi-head attention, feed-forward block, layer norm, residual connections, training loop with cross-entropy. About 200–300 lines of PyTorch. No nn.Transformer.',
-                'THE TRAINING. Train on a Burmese Wikipedia dump on free Colab or Kaggle. A few million parameters is enough.',
-                'THE REPORT. Perplexity per tokenizer, sample generations, loss curves, and a written section on what broke.'
+                'Select one repetitive workflow with a clear input and a useful outcome.',
+                'Connect an API or form to a safe test destination; do not commit credentials or personal data.',
+                'Add validation, failure notifications, and an idempotent retry strategy.',
+                'Document the workflow, setup, permissions, and a short demo using sample data.',
+                'Package it as a bounded automation service rather than promising a general-purpose AI agent.'
               ],
-              why: '(a) INTERVIEW INSURANCE — the EMAI interview is 10–15 minutes with academics who ask things like “what does the softmax in attention normalise over” or “why is positional encoding needed at all”. If you have only ever called model.fit(), that goes badly. (b) The winning tokenizer becomes a component Core 1 reuses, so the two projects feed each other instead of competing. Feeds: Academic Excellence.',
+              why: 'Combines practical integration skills with a concrete freelance offering and a demonstrable project.',
               sources: [
-                { label: 'Karpathy — Zero to Hero', url: 'https://karpathy.ai/zero-to-hero.html' },
-                { label: 'nanoGPT', url: 'https://github.com/karpathy/nanoGPT' },
-                { label: '“Attention Is All You Need” — read line by line', url: 'https://arxiv.org/abs/1706.03762' },
-                { label: 'google/sentencepiece', url: 'https://github.com/google/sentencepiece' },
-                { label: 'Burmese Wikipedia dumps', url: 'https://dumps.wikimedia.org' }
+                { label: 'Learning Guide — Automation & AI track', url: '../Learning%20Guide/07-automation-ai/README.md' },
+                { label: 'n8n documentation', url: 'https://docs.n8n.io' }
               ],
-              output: 'One repo, one notebook per stage, one write-up on the tokenizer comparison (publishable as a standalone blog post).',
-              time: '5–6 weeks · parallel with Core 1' },
-            { key: 'C3', doneId: 'pfp3', code: 'CORE 3', crits: ['PX'],
-              name: 'Research Assistant Agent',
-              what: 'A working AI agent that reads documents you give it, answers questions with citations, and calls tools. Critically, it ships with a test suite that proves how often it is right. An agent with no evaluation is a demo, and a demo is worth nothing.',
+              output: 'A test workflow export, setup notes, sample run, and a short service description.',
+              time: 'After or alongside the first data sample, based on actual workload' },
+            { key: 'C3', doneId: 'career-project-capstone', code: 'OPTIONAL · DATA/AI', crits: ['AE', 'IN'],
+              name: 'Erasmus-aligned Data/AI capstone',
+              what: 'Choose one bounded Data/AI question after checking the target Erasmus programme and available time. A low-resource-language data or model-evaluation project is one possible direction, not a commitment.',
               work: [
-                'Ingest a document set (my EMAI research folder, or Yever reports). Chunk, embed, store in Chroma or Qdrant.',
-                'Build the retrieval loop. Force the model to cite which chunk each claim came from.',
-                'Add tool calling: web search and a calculator, so it can go beyond the docs.',
-                'BUILD AN EVALUATION HARNESS. Hand-write 50 question/answer pairs. Measure answer accuracy, retrieval hit rate, hallucination rate, and latency. Almost nobody does this step — it is what makes the project look professional.',
-                'Deploy on my existing VPS. Wire it into my n8n instance.'
+                'Write a one-sentence question, identify a lawful dataset, and define a baseline before choosing a model.',
+                'Use the smallest method that can answer the question; record data sources, limitations, and reproducible steps.',
+                'Evaluate with appropriate measures and inspect errors rather than presenting a demo as a result.',
+                'Publish a short technical report and repository only when the work is useful for the selected programme or career.'
               ],
-              why: 'Practical Experience — maps to EMAI’s Intelligent Decision Making track and its 12 industrial partners. Also directly sellable as freelance work, so it does double duty.',
+              why: 'Could strengthen Data/AI evidence, but it is optional and must not displace degree completion or paid client work.',
               sources: [
-                { label: 'LangGraph', url: 'https://langchain-ai.github.io/langgraph/' },
-                { label: 'Pydantic AI', url: 'https://ai.pydantic.dev' },
-                { label: 'Chroma', url: 'https://www.trychroma.com' },
-                { label: 'Qdrant', url: 'https://qdrant.tech' },
-                { label: 'Ragas', url: 'https://docs.ragas.io' },
-                { label: 'FastAPI', url: 'https://fastapi.tiangolo.com' },
-                { label: 'my n8n instance' }
+                { label: 'Learning Guide — Data track', url: '../Learning%20Guide/05-data/README.md' },
+                { label: 'Learning Guide — Automation & AI track', url: '../Learning%20Guide/07-automation-ai/README.md' }
               ],
-              output: 'Deployed agent on my VPS + the 50-question evaluation report (accuracy, retrieval hit rate, hallucination rate, latency).',
-              scope: 'DEFERRED TO JANUARY 2027 — I already have the VPS and n8n, so it will be fast when I get to it. EMAI will not see it in 2026 either way.',
-              time: '4 weeks' },
-            { key: 'C4', doneId: 'pfp4', code: 'CORE 4', crits: ['PX'],
-              name: 'The Yever Case Study',
-              what: 'Take one real analysis I already did at work, remove anything confidential, get written permission, and rebuild it publicly as proper decision analysis.',
+              output: 'A scoped dataset/model experiment with a reproducible baseline, measured results, and limitations.',
+              scope: 'Do not begin until the first service deliverables and programme-fit check are complete.',
+              time: 'Optional · scope after the March 2027 review' },
+            { key: 'C4', doneId: 'career-project-case-study', code: 'OPTIONAL · EXPERIENCE', crits: ['PX', 'IN'],
+              name: 'Public-safe work case study',
+              what: 'Turn one work or client result into a portfolio case study only if you have permission to publish it; otherwise use a public or synthetic example.',
               work: [
-                'State the question the client actually faced (“should they do X or Y”, not “here is some data”).',
-                'Show the method, including what data I had and what I did not.',
-                'Quantify uncertainty. No single number presented as fact.',
-                'Give a recommendation, and state when it would be wrong.',
-                'Publish with the charts rebuilt properly.'
+                'Describe the problem without exposing confidential information.',
+                'Explain the data, method, and uncertainty in plain language.',
+                'Show the result and the limits of the recommendation.',
+                'Get written permission before using employer/client material; otherwise recreate the analysis from a public dataset.'
               ],
-              why: 'Practical Experience — EMAI lists “professional experience in a related field” as an optional supporting document. My analyst job is currently one unverifiable CV line; this turns it into evidence. Cheapest points on the whole list.',
-              sources: [ { label: 'Yever work materials — GET THE PERMISSION FIRST' } ],
-              output: 'Public case-study write-up with properly rebuilt charts.',
-              scope: 'PULLED FORWARD TO JULY — needs zero new skills. My one early win.', scopeTone: 'good',
-              time: '2 weeks · GET THE PERMISSION FIRST' }
+              why: 'Makes existing experience legible to clients and future programme reviewers without overstating or disclosing private work.',
+              sources: [ { label: 'Use public/synthetic data or obtain explicit permission first' } ],
+              output: 'A concise, publishable case study with reproducible charts and a clear permission boundary.',
+              time: 'Only when permission and workload allow' }
           ],
           additional: [
-            { key: 'A', code: 'A', badge: 'STRONGEST ADDITION', crits: ['IN'],
-              name: 'Burmese Voice',
-              what: 'Fine-tune OpenAI’s Whisper for Burmese speech recognition — Whisper is weak on Burmese. Same shape as Core 1 (baseline → fine-tune → evaluate with word error rate), so most of the tooling is reused.',
-              why: 'The best addition: it makes me the person who works on Burmese across text, tokenisation AND speech — a coherent research identity, not three unrelated projects.',
-              sources: [
-                { label: 'Mozilla Common Voice — check Burmese coverage', url: 'https://commonvoice.mozilla.org' },
-                { label: 'open Burmese broadcast audio' }
-              ],
-              time: '6 weeks' },
-            { key: 'B', code: 'B', crits: ['PX'],
-              name: 'Slide Machine',
-              what: 'A tool that turns a report into a branded PowerPoint deck automatically, using python-pptx plus an LLM for structuring.',
-              why: 'Literally my Yever job, automated. Weak research signal, strong freelance product.',
-              sources: [ { label: 'python-pptx', url: 'https://python-pptx.readthedocs.io' } ],
-              time: '3 weeks' },
-            { key: 'C', code: 'C', crits: ['AE'],
-              name: 'Synthetic Vision',
-              what: 'Use Blender (which I already know) to generate labelled synthetic images, train an object detector on them, test on real photos, and measure the accuracy drop — the “sim-to-real gap”, an active research area.',
-              why: 'The only project that uses my 3D skills. Pick this if I want the ROBOTICS track at Radboud.',
-              sources: [ { label: 'Blender', url: 'https://www.blender.org' } ],
-              time: '6 weeks' },
-            { key: 'D', code: 'D', crits: ['IN'],
-              name: 'Sky Survey',
-              what: 'Train a classifier on Galaxy Zoo images for galaxy morphology, or detect exoplanet transits in Kepler light curves. Pure scientific machine learning.',
-              why: 'Its real value is authenticity: my interest in cosmology is genuine and long-standing, and a motivation letter that says “I have read about this for years, here is what I built” is more convincing than one that does not. Low priority, high authenticity.',
-              sources: [
-                { label: 'Galaxy Zoo', url: 'https://www.zooniverse.org/projects/zookeeper/galaxy-zoo' },
-                { label: 'Kepler light curves', url: 'https://archive.stsci.edu/kepler/' }
-              ],
-              time: '4 weeks' },
-            { key: 'E', code: 'E', crits: ['AE'],
-              name: 'Decision Agent',
-              what: 'A reinforcement learning agent (Q-learning, then DQN) on a Gym environment.',
-              why: 'ONLY do this if I choose the Intelligent Decision Making track. Otherwise it is time spent on something reviewers will not ask about.',
-              sources: [
-                { label: 'Gymnasium', url: 'https://gymnasium.farama.org' },
-                { label: 'Sutton & Barto', url: 'http://incompleteideas.net/book/the-book.html' }
-              ],
-              time: '4 weeks' }
+            { key: 'client-improvement', code: 'OPTIONAL', crits: ['PX'],
+              name: 'One client-led improvement',
+              what: 'Choose a small improvement based on a real client need or validated freelance lead, such as a recurring report, data-quality check, or workflow integration.',
+              why: 'Keeps further building tied to actual demand rather than speculative features.',
+              sources: [ { label: 'Define scope and permissions with the client before starting' } ],
+              time: 'Only after the first two deliverables and only if capacity allows' }
           ]
         },
-        excluded: 'Kaggle medal chasing, tutorial clones, a portfolio website. They eat the time Core 1 needs.',
+        excluded: 'Avoid building multiple oversized demos before finishing one useful deliverable. Do not treat portfolio projects as academic credits or confirmed admission advantages.',
         criticalPath: {
           nodes: [
-            { label: 'Linear algebra basics' }, { label: 'Python & NumPy' }, { label: 'PyTorch' },
-            { label: 'Matrix calculus & backprop' }, { label: 'Transformers & attention' }, { label: 'Tokenisation' },
-            { label: 'BUILD: Burmese Mini-GPT', build: 'C2' },
-            { label: 'Fine-tuning & LoRA' }, { label: 'Translation evaluation' },
-            { label: 'BUILD: Burmese Translator', build: 'C1' },
-            { label: 'Embeddings & RAG' }, { label: 'Evaluation harnesses' },
-            { label: 'BUILD: Research Assistant Agent', build: 'C3' }
+            { label: 'Data foundations · Python, SQL, spreadsheets' },
+            { label: 'Clean and validate data' },
+            { label: 'BUILD: reporting service sample', build: 'C1' },
+            { label: 'Explain results and limitations' },
+            { label: 'APIs, webhooks, and n8n' },
+            { label: 'BUILD: workflow automation demo', build: 'C2' },
+            { label: 'Model evaluation and responsible AI' },
+            { label: 'Choose a programme-aligned question' },
+            { label: 'BUILD: optional Data/AI capstone', build: 'C3' }
           ],
-          caption: 'Research Practice (Group 7) runs in PARALLEL from day one, not at the end. Start reading papers in week one — not in October when you sit down to write.'
+          caption: 'Learn against the published Learning Guide chapters. Complete the first service deliverables and UoPeople requirements before expanding into a larger AI project.'
         },
         skillGroups: [
-          { n: 1, name: 'Mathematics for AI', sub: 'foundation — everything depends on it', skills: [
-            { name: 'Linear algebra', detail: 'Vectors, matrices, matmul, dot products, eigenvectors.',
-              srcs: [ { label: '3Blue1Brown — Essence of Linear Algebra', url: 'https://www.3blue1brown.com/topics/linear-algebra' }, { label: 'then MIT 18.06 — Strang', url: 'https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/' } ] },
-            { name: 'Calculus & matrix calculus', prereq: 'linear algebra', detail: 'Partial derivatives, chain rule, gradients, Jacobians.' },
-            { name: 'Probability & statistics', detail: 'Distributions, expectation, Bayes, MLE.' },
-            { name: 'Information theory', prereq: 'probability', detail: 'Entropy, cross-entropy, KL divergence, perplexity — perplexity is Burmese Mini-GPT’s metric.', proj: { label: 'Burmese Mini-GPT', key: 'C2' } },
-            { name: 'Optimisation', prereq: 'calculus', detail: 'Gradient descent, SGD, momentum, Adam, LR schedules.' } ] },
-          { n: 2, name: 'Software Engineering', sub: 'the EMAI programming ECTS bucket lives here', skills: [
-            { name: 'Python, advanced', detail: 'Classes, typing, decorators, generators.' },
-            { name: 'NumPy', prereq: 'Python + linear algebra' },
-            { name: 'pandas', prereq: 'NumPy', proj: { label: 'The Yever Case Study', key: 'C4' } },
-            { name: 'Git & GitHub', detail: 'Branching, PRs, a README a stranger can run. Note: a messy repo undoes a good project.' },
-            { name: 'Reproducibility', detail: 'Virtual envs, pinned deps, random seeds, config files.' },
-            { name: 'Testing with pytest', proj: { label: 'Research Assistant Agent', key: 'C3' }, detail: 'The eval harness IS a test suite.' },
-            { name: 'Docker', prereq: 'shell basics' },
-            { name: 'FastAPI', prereq: 'Python' } ] },
-          { n: 3, name: 'Machine Learning', skills: [
-            { name: 'Data cleaning & feature work', prereq: 'pandas' },
-            { name: 'Supervised learning', prereq: 'probability + NumPy' },
-            { name: 'Model evaluation', prereq: 'probability', detail: 'Splits, cross-validation, precision, recall, F1 — and knowing which metric is a lie for your problem.',
-              flag: 'Most underrated skill on this page — needed by every project.' },
-            { name: 'Unsupervised learning', prereq: 'linear algebra', detail: 'Clustering, PCA.' },
-            { name: 'scikit-learn', prereq: 'NumPy' } ] },
-          { n: 4, name: 'Deep Learning', skills: [
-            { name: 'PyTorch', prereq: 'NumPy + calculus', detail: 'Tensors, autograd, nn.Module, hand-written training loops.' },
-            { name: 'Backpropagation by hand', prereq: 'matrix calculus + PyTorch', flag: 'Single most likely interview question.' },
-            { name: 'Neural architectures', prereq: 'PyTorch', detail: 'MLPs, CNNs, activations.' },
-            { name: 'Transformers & attention', prereq: 'PyTorch + linear algebra', detail: 'Self-attention, multi-head, positional encoding, layer norm, residuals — implemented from nothing.', proj: { label: 'Burmese Mini-GPT', key: 'C2' } },
-            { name: 'Training at scale', prereq: 'PyTorch', detail: 'Mixed precision, gradient accumulation, checkpointing, surviving a free-tier GPU.' },
-            { name: 'Fine-tuning & PEFT', prereq: 'transformers', detail: 'LoRA, quantisation.', proj: { label: 'Burmese Translator', key: 'C1' } } ] },
-          { n: 5, name: 'Natural Language Processing', sub: 'my specialisation', skills: [
-            { name: 'Tokenisation', prereq: 'Python', detail: 'BPE, SentencePiece, WordPiece — AND the Burmese problem: no spaces between words. This IS Burmese Mini-GPT’s core question.', proj: { label: 'Burmese Mini-GPT', key: 'C2' } },
-            { name: 'Embeddings', prereq: 'linear algebra', detail: 'Static, then contextual.' },
-            { name: 'Sequence-to-sequence', prereq: 'transformers', detail: 'Encoder-decoder, beam search.', proj: { label: 'Burmese Translator', key: 'C1' } },
-            { name: 'Translation evaluation', prereq: 'model evaluation', detail: 'BLEU and why it is not enough, chrF++, COMET, human error analysis.' },
-            { name: 'Prompting, RAG, tool calling', prereq: 'transformers', proj: { label: 'Research Assistant Agent', key: 'C3' } },
-            { name: 'Speech recognition', prereq: 'transformers', opt: 'OPTIONAL · only for Burmese Voice' } ] },
-          { n: 6, name: 'AI Engineering & Systems', skills: [
-            { name: 'Vector databases & retrieval', prereq: 'embeddings', detail: 'Chunking strategy — why chunk size decides everything.' },
-            { name: 'Agent frameworks', prereq: 'RAG + tool calling', detail: 'LangGraph, Pydantic AI, state machines, error recovery.' },
-            { name: 'Evaluation harnesses', prereq: 'model evaluation + testing', detail: 'This is what separates Research Assistant Agent from a toy.', proj: { label: 'Research Assistant Agent', key: 'C3' } },
-            { name: 'Deployment & monitoring', prereq: 'Docker + FastAPI', detail: 'I already have the VPS and n8n — use them.' } ] },
-          { n: 7, name: 'Research Practice', flag: 'My weakest area — and the one EMAI weighs most heavily as a differentiator.', skills: [
-            { name: 'Reading papers properly', detail: 'The three-pass method. Start with the NLLB paper and “Attention Is All You Need”.' },
-            { name: 'LaTeX & Overleaf' },
-            { name: 'Experiment tracking', prereq: 'any training loop', detail: 'Weights & Biases: log every run, never lose a result.' },
-            { name: 'Ablation studies', prereq: 'experiment tracking', detail: 'Remove one component at a time to prove which part did the work — this is what makes reviewers take a paper seriously.' },
-            { name: 'Scientific writing', prereq: 'everything above', detail: 'Abstract, method, results table, limitations — the limitations section is where honesty buys credibility.' },
-            { name: 'Dataset curation & licensing', detail: 'Needed to release Burmese data publicly.', proj: { label: 'Burmese Translator', key: 'C1' } } ] }
+          { n: 1, name: 'Data foundations', sub: 'build useful, reliable analysis', skills: [
+            { name: 'Spreadsheets and data quality', detail: 'Inspect source data, identify missing values and inconsistent categories, and document assumptions.' },
+            { name: 'SQL', detail: 'Filter, join, aggregate, and validate data from relational sources.' },
+            { name: 'Python and pandas', proj: { label: 'Data cleanup and reporting sample', key: 'C1' }, detail: 'Use notebooks or scripts to make data cleaning repeatable.' },
+            { name: 'Statistics and uncertainty', detail: 'Choose honest summaries, explain uncertainty, and avoid unsupported causal claims.' },
+            { name: 'Charts and communication', detail: 'Select charts that answer the stated question and explain them clearly.' } ] },
+          { n: 2, name: 'Software and delivery', skills: [
+            { name: 'Git and GitHub', detail: 'Keep work reviewable, document setup, and avoid publishing secrets or private data.' },
+            { name: 'APIs and webhooks', prereq: 'Python or JavaScript basics', detail: 'Understand requests, responses, authentication boundaries, and failure cases.' },
+            { name: 'Testing and validation', detail: 'Check inputs, outputs, and important assumptions before automating a workflow.' },
+            { name: 'n8n workflows', proj: { label: 'n8n data and workflow automation', key: 'C2' }, detail: 'Connect tools with clear ownership, permissions, and observable failures.' },
+            { name: 'Documentation and handover', detail: 'Provide setup notes, operating instructions, and a concise explanation for a client.' } ] },
+          { n: 3, name: 'Applied AI', sub: 'after data foundations and service work', skills: [
+            { name: 'AI and ML fundamentals', detail: 'Understand the task, data, baseline, and limitations before selecting a model.' },
+            { name: 'Model evaluation', detail: 'Select measures that match the use case and inspect errors, not just headline scores.' },
+            { name: 'Responsible AI and data handling', detail: 'Consider privacy, consent, licensing, bias, and human review.' },
+            { name: 'Prompting and retrieval', opt: 'OPTIONAL · after the first service deliverables' },
+            { name: 'Research communication', proj: { label: 'Erasmus-aligned Data/AI capstone', key: 'C3' }, detail: 'Write a reproducible question, method, result, and limitations.' } ] }
         ],
         tracks: [
-          { key: 'sec', name: 'Security & cryptography', track: 'Track: Cybersecurity · Radboud',
-            detail: 'Cryptography, security fundamentals.',
-            badge: 'DOUBLE PURPOSE — also the fastest way to strengthen the AT-RISK computing-science ECTS bucket in Zone A. Worth some study even if I do not pick this track. Click to jump to Zone A.' },
-          { key: 'rl', name: 'Reinforcement learning', track: 'Track: Intelligent Decision Making',
-            detail: 'MDPs → value functions → Q-learning → policy gradients → DQN.',
-            pair: 'Pairs with Additional Project E — Decision Agent.',
-            srcs: [ { label: 'Sutton & Barto', url: 'http://incompleteideas.net/book/the-book.html' }, { label: 'David Silver lectures', url: 'https://www.davidsilver.uk/teaching/' } ] },
-          { key: 'cv', name: 'Computer vision', track: 'Track: Robotics',
-            detail: 'CNNs → object detection → synthetic data & the sim-to-real gap.',
-            pair: 'Pairs with Additional Project C — Synthetic Vision, using my Blender skills.' }
+          { key: 'data', name: 'Data analytics', track: 'Career focus',
+            detail: 'Python, SQL, data quality, clear reporting, and responsible handling.',
+            badge: 'FIRST PRIORITY — directly supports small, bounded freelance services.' },
+          { key: 'automation', name: 'Automation and integration', track: 'Career focus',
+            detail: 'APIs, webhooks, n8n, notifications, and reliable handover.',
+            pair: 'Build the automation demo after choosing a real, testable workflow.' },
+          { key: 'ai', name: 'Applied AI', track: 'Study-readiness option',
+            detail: 'Evaluation, data-aware model use, limitations, and a scoped research question.',
+            pair: 'Choose a capstone only after verifying programme fit and available time.' }
         ],
         experience: [
-          { area: 'Research — my biggest gap', crit: 'AE', text: 'P1 preprint (in my control — do regardless). Apply to Fatima Fellowship, ML Collective, and Cohere Labs open science community (Aya multilingual work fits Burmese directly). Contribute Burmese data to SEA NLP dataset efforts.' },
-          { area: 'Professional', crit: 'PX', text: 'Secure one data/automation-flavoured project at Yever that I can name publicly.' },
-          { area: 'Freelance', crit: 'PX', text: '2–3 completed Upwork or Fiverr contracts in AI/automation with public reviews before December — public reviews are third-party verifiable.' },
-          { area: 'Extracurricular', crit: 'IN', text: 'Run one free intro AI/Python workshop for the Myanmar tech or Fuxing community, and write it up.' }
+          { area: 'Freelance pipeline', crit: 'PX', text: 'Define one or two narrowly scoped offers, prepare honest examples, identify suitable channels, and track outreach and replies. Do not assume a client or income target.' },
+          { area: 'Client delivery', crit: 'PX', text: 'For each engagement, agree scope, access, privacy, deliverables, and handover before work begins.' },
+          { area: 'Data/AI learning', crit: 'AE', text: 'Follow published Learning Guide chapters that support the next deliverable; keep unfinished AI chapters optional.' },
+          { area: 'Study application evidence', crit: 'IN', text: 'Keep programme requirements, official responses, transcript mapping, and English-medium evidence together.' }
         ],
         docs: [
-          { id: 'pfd1', label: 'Passport / ID' },
-          { id: 'pfd2', label: 'Degree — or signed statement that I will complete it before EMAI starts' },
-          { id: 'pfd3', label: 'Academic transcript with CGPA — target 3.7, currently 3.37' },
-          { id: 'pfd4', label: 'CV in English — MAXIMUM 2 pages (longer = automatic rejection)' },
-          { id: 'pfd5', label: 'Motivation letter — 600 to 800 words (longer = automatic rejection)' },
-          { id: 'pfd6', label: '1-minute intro video, max 30 MB (longer = automatic rejection) — not required if self-funded' },
-          { id: 'pfd7', label: 'TWO recommendation letters, academic preferred — START ASKING IN JULY' },
-          { id: 'pfd8', label: 'EMAI Student Supplement Questionnaire — new version for each cohort' },
-          { id: 'p1b', label: 'English certificate: IELTS Academic 6.5 overall AND every subscore 6.5 (CEFR C1), or TOEFL iBT 90+ with all subscores 22+',
-            flag: 'UoPeople is US-based but NOT a research university — do NOT assume an exemption. Shared task: this is the same checkbox as “Sit IELTS or TOEFL” in the Study Abroad Plan.' }
+          { id: 'career-doc-id', label: 'Valid identity document, if required by the selected programme or client platform' },
+          { id: 'career-doc-degree', label: 'UoPeople degree status and expected completion evidence; user-reported target: February 2027, with 3 courses remaining' },
+          { id: 'career-doc-transcript', label: 'Current official transcript and programme-specific course/credit mapping' },
+          { id: 'career-doc-cv', label: 'Current CV tailored to the verified opportunity; follow that opportunity’s instructions' },
+          { id: 'career-doc-english', label: 'UoPeople English-medium evidence and written exemption decision, if requested; approval is not assumed' }
         ],
-        docsNote: 'Professional experience, research experience, additional academic training.',
-        realityCheck: '23 weeks until the deadline. About 12 to 15 hours a week alongside work and UoPeople — roughly 300 hours total. Going from Python basics to a from-scratch transformer PLUS a fine-tuned NLLB model PLUS a deployed agent in 300 hours is not achievable. Below is what fits. The 2026 application still goes in, because Academic Excellence and Inclusiveness are scored independently of the portfolio, and the marginal cost of submitting is near zero.',
+        docsNote: 'For each programme, check the current official list, format, deadline, and whether an item is required before preparing or submitting it.',
+        realityCheck: 'The user-reported planning capacity is about 40 hours per week total for roughly three months from 2 Dec 2026, including freelance work and remaining UoPeople study. No weekly split or post-March availability was provided. Prioritise paid work, degree completion, and one finished data/automation deliverable; review actual workload around 2 Mar 2027.',
         months: [
-          { m: 'Jul 2026', now: true, win: [6, 6], prog: 'Phase 0 (Python, properly) + Phase 1 starts (NumPy).', items: [
-            { id: 'pfgate', label: 'EMAIL THE EMAI COORDINATOR WITH THE ECTS TABLE (the Zone A gate action)' },
-            { id: 'pfp4', label: 'Core 4 (Yever Case Study) done — pulled forward, zero new skills, the one early win' },
-            { id: 'pfm1b', label: 'Book IELTS' },
-            { id: 'p1k', label: 'Identify 2 instructors for recommendation letters (shared with Study Abroad Plan)' } ] },
-          { m: 'Aug 2026', win: [7, 7], prog: 'Phase 1 done. Phase 2 (Git, pytest). Phase 3 starts (PyTorch).',
-            warn: 'August produces nothing visible. This is the month you will want to abandon the plan and start a project instead. Do not. Every week of PyTorch skipped in August costs three weeks of debugging in October.',
-            items: [
-            { id: 'pfm2a', label: 'NOTHING BUILT — THIS IS CORRECT. Read the NLLB paper and “Attention Is All You Need” in the background' } ] },
-          { m: 'Sep 2026', win: [8, 8], prog: 'Phase 3 done, including MICROGRAD. Phase 4 (Hugging Face).', items: [
-            { id: 'p1b', label: 'IELTS taken (shared with Study Abroad Plan)' },
-            { id: 'pfm3b', label: 'Burmese corpus collected and cleaned' },
-            { id: 'pfm3c', label: 'Core 2 (Burmese Mini-GPT) scoped' } ] },
-          { m: 'Oct 2026', win: [9, 9], prog: 'Applying, not learning.', items: [
-            { id: 'pfp2', label: 'CORE 2 (Burmese Mini-GPT) BUILT — the tokenizer comparison is the headline result' },
-            { id: 'pfm4a', label: 'Core 1 baseline run: NLLB-200 on FLORES-200, chrF++ and COMET recorded' } ] },
-          { m: 'Nov 2026', win: [10, 10], prog: 'Applying.', items: [
-            { id: 'pfm5a', label: 'Core 1: one LoRA fine-tune, re-evaluation, 50-sentence error analysis' },
-            { id: 'pfm5b', label: 'CV cut to 2 pages' },
-            { id: 'pfm5c', label: 'Motivation letter — 3 drafts' },
-            { id: 'pfm5d', label: '1-minute video filmed' },
-            { id: 'pfm5e', label: 'Both recommendation letters secured' } ] },
-          { m: 'Mid-Nov → 20 Dec 2026 · EMAI scholarship window', hot: true, win: [10, 11], items: [
-            { id: 'p2a', label: 'SUBMIT IN THE FIRST WEEK of the window (expected ~15 Nov – 20 Dec, per the 2026 cohort) — shared with Study Abroad Plan' },
-            { id: 'pfm6b', label: 'Apply to 2–3 sibling EMJMDs the same cycle with the same documents' } ] },
-          { m: 'Jan – Mar 2027', win: [12, 14], prog: 'PARALLEL TRACK UNFROZEN — JavaScript, TypeScript, React.', items: [
-            { id: 'pfm7a', label: 'Finish Core 1 properly — write the paper' },
-            { id: 'pfp3', label: 'Build Core 3 (fast — the VPS and n8n already exist)' },
-            { id: 'pfm7b', label: 'Results expected before roughly 10 March' },
-            { id: 'p3b', label: 'UoP graduation (shared with Study Abroad Plan)' } ] }
+          { m: '2–31 Dec 2026', now: true, win: [0, 0], prog: 'Set priorities and finish a small, public-safe data sample.', items: [
+            { id: 'career-gate-current', label: 'Request written programme-specific confirmation: eligibility, credit mapping, and English-medium evidence' },
+            { id: 'career-project-data', label: 'Scope and complete the first data cleanup/reporting service sample' },
+            { id: 'career-doc-transcript', label: 'Collect the current UoPeople transcript and list remaining degree requirements' } ] },
+          { m: 'Jan 2027', win: [1, 1], prog: 'Use the first deliverable to test freelance positioning and outreach.', items: [
+            { id: 'career-project-automation', label: 'Build a bounded n8n/API workflow demo with validation and failure handling' },
+            { id: 'career-doc-cv', label: 'Update CV and service descriptions using completed work, not planned claims' },
+            { id: 'career-doc-english', label: 'Follow up on the English-medium evidence/exemption request if needed' } ] },
+          { m: 'Feb 2027', win: [2, 2], prog: 'Complete remaining UoPeople coursework; verify current application options.', items: [
+            { id: 'career-doc-degree', label: 'Check degree completion status against the user-reported February 2027 target' },
+            { id: 'career-doc-id', label: 'Check identity-document validity for any verified opportunity' },
+            { id: 'career-doc-transcript', label: 'Request an updated transcript if available and required' } ] },
+          { m: 'Around 2 Mar 2027 · review', hot: true, win: [3, 3], prog: 'Replan from actual outcomes; do not assume future weekly availability.', items: [
+            { id: 'career-review-2027-03', label: 'Review freelance traction, UoPeople progress, official programme responses, and actual hours available' },
+            { id: 'career-project-capstone', label: 'Only if capacity and programme fit are confirmed: scope a Data/AI capstone' },
+            { id: 'career-project-case-study', label: 'Only with permission or public/synthetic data: prepare a work case study' } ] }
         ]
       },
       // ============================================================
@@ -1968,113 +1784,102 @@ class Component extends DCLogic {
       home: {
         strategy: {
           focus: {
-            title: 'Focus now — the China track leads',
-            text: 'Learning Chinese is the daily core. CSC Type A (embassy channel, language year) is the target; CIS via Fuxing is the backup; CSC Type B (Kunming bachelor) is the fallback only.',
+            title: 'Career first — freelance-ready Data/AI work',
+            text: 'Use the next three months (about 40 hours per week total) to pursue freelance work, finish the remaining UoPeople credits, and build useful Data/AI evidence. Reassess workload after 2 March 2027; no fixed weekly split is assumed.',
             routes: [
-              { label: 'CSC Type A · primary', tone: 'primary', go: 'A' },
-              { label: 'CIS · backup', tone: 'backup', go: 'B' },
-              { label: 'CSC Type B · fallback', tone: 'fallback', go: 'C' }
+              { label: 'Career & Freelancing', tone: 'primary', nav: 'pf' },
+              { label: 'Data & AI Learning', tone: 'backup', nav: 'pg' },
+              { label: 'Study Abroad', tone: 'fallback', nav: 'plan' }
             ]
           },
           parallel: {
-            title: 'In parallel — EMAI preparation',
-            text: 'IELTS, the portfolio projects, and the programming phases run alongside — I do not expect a first-try acceptance. The Dec 2026 EMAI application is a scored practice run; the China year is the strengthening year, and the Nov/Dec 2027 reapplication goes in with a published preprint behind it.'
+            title: 'Study abroad — Erasmus first, China language in parallel',
+            text: 'Try the currently available cycles without IELTS or HSK certificates only if the official rules allow it. Request UoPeople English-medium evidence for an Erasmus exemption; do not treat approval, eligibility, or deadlines as confirmed until the programmes respond.'
           },
           insights: [
-            { text: 'HSK 3 ≈ 600 words and roughly 250–300 hours of cumulative study — a steady 5–7 hours a week from July lands HSK 3 before the CIS window opens around 1 March 2027. Register early: HSK seats in Yangon fill weeks ahead.',
-              src: { label: 'chinesetest.cn — HSK registration', url: 'https://www.chinesetest.cn' } },
-            { text: 'CSC embassy windows are set per country by each embassy — for Myanmar it has run roughly Oct–Jan for a September intake. Confirm in writing with the embassy education office; the same email should settle whether a Type A language year counts against the “similar scholarship within 3 years” rule for a later CSC master’s.',
-              src: { label: 'campuschina.org — CSC portal', url: 'https://www.campuschina.org' } },
-            { text: 'EMAI awards roughly 15 scholarships per cohort and re-scores every applicant fresh each cycle — nothing carries over from a rejection. A 2027 reapplication with a preprint, real baseline numbers, and IELTS already banked starts from a genuinely higher rank, not a “rejected once” flag.',
-              src: { label: 'EMAI — access & admission', url: 'https://www.upf.edu/web/emai/access-admission' } },
-            { text: 'Both language scholarships release results about 3 months before the September start — so Mar–Jun 2027 is the only stretch where the Europe and China branches can collide. The decision fork in the Study Abroad Plan resolves it: an EMAI offer drops the China year.' }
+            { text: 'Application deadlines, intake dates, English-test exemptions, and missing-document rules are programme-specific. Verify each current cycle directly before submission.',
+              src: { label: 'Erasmus Mundus student page', url: 'https://erasmus-plus.ec.europa.eu/opportunities/opportunities-for-individuals/students/erasmus-mundus-joint-masters' } },
+            { text: 'Chinese is a familiarity goal, not an HSK target. Confirm whether the selected language-program scholarship accepts an application without HSK before applying.',
+              src: { label: 'China Scholarship Council portal', url: 'https://www.campuschina.org' } },
+            { text: 'The Learning Guide supports project skills and preparation; it does not by itself award academic credits. Use the official UoPeople transcript for programme eligibility.' },
+            { text: 'At the March 2027 review, update the plan using actual application responses, degree status, freelance traction, and your then-current availability.' }
           ]
         }
       },
       // ============================================================
-      // PLAN 3 · PROGRAMMING — exists only to feed the Portfolio
-      // Building Plan. Python-only critical path; JS track FROZEN
-      // until January 2027.
+      // DATA & AI LEARNING — follows published Learning Guide chapters
+      // and supports career delivery plus future study readiness.
       // ============================================================
       programming: {
         meta: {
-          title: 'Programming Plan',
-          kicker: 'Plan 3 · Jul 2026 → Jan 2027 · ~155 hours across five phases',
-          headline: 'The engine room',
-          purpose: 'This plan exists to feed the Portfolio Building Plan. Nothing is learned here for its own sake. Every skill links to the project that needs it.'
+          title: 'Data & AI Learning Plan',
+          kicker: 'Learning Guide pathway · review at the March 2027 planning checkpoint',
+          headline: 'Learn by building useful work',
+          purpose: 'Follow published Data and Automation & AI primers in the Learning Guide, then apply relevant skills to freelance deliverables and a future Erasmus-aligned project. Unpublished chapters are not prerequisites.'
         },
         resources: {
           activate: {
-            title: 'ACTIVATE NOW', sub: 'free · via GitHub Student Pack', items: [
-              { name: 'DataCamp', badge: '3 months free',
-                good: 'NumPy, pandas, matplotlib, scikit-learn, statistics (Phase 1 and parts of Phase 4).',
-                bad: 'PyTorch and deep learning — too shallow for the EMAI interview. Also: you never leave its sandbox, so you never learn to fix your own environment.',
-                note: 'Activate in JULY — the 3-month clock covers exactly Phases 1 and 4.' },
-              { name: 'Educative', badge: '6 months free',
-                good: 'Phase 0 Python OOP, algorithms and data structures. Text-based, fast to skim.' }
+            title: 'START WITH THE LEARNING GUIDE', sub: 'use published chapters before adding courses', items: [
+              { name: 'Data foundations', badge: 'Published · Data track',
+                good: 'Start with DATA-P01/P02 and DATA-01/02 for database and SQL foundations; continue to DATA-09/10 when relevant to reporting.',
+                note: 'Apply each chapter to a small, reproducible data sample instead of collecting courses.' },
+              { name: 'Automation & AI primers', badge: 'Published primers',
+                good: 'Use AI-P01/P02 for basic AI/ML and API/automation concepts; confirm chapter publication status before relying on later material.',
+                note: 'Automation & AI chapters AI-01–AI-07 are not assumed as prerequisites.' }
             ] },
           avoid: {
-            title: 'DO NOT BUY', items: [
-              { name: 'Scrimba', text: 'For JavaScript and frontend platform — that is the PARALLEL TRACK, frozen until January 2027. Paying now means paying monthly for something I am not allowed to open for five months. Revisit January 2027.' },
-              { name: 'Frontend Masters', text: 'DO NOT ACTIVATE YET. It is a JS and Node platform. Save the 6 free months for when the Parallel Track unfreezes in January 2027.' }
+            title: 'KEEP THE SCOPE SMALL', items: [
+              { name: 'Large AI builds', text: 'Do not begin a large model, agent, or app before the first practical data and automation deliverables are complete and the scope is verified.' },
+              { name: 'Extra subscriptions', text: 'Do not pay for learning tools unless a specific current deliverable requires them and the cost is acceptable.' }
             ] },
           money: {
-            title: 'WHERE THE MONEY ACTUALLY GOES', items: [
-              { name: 'Google Colab Pro', text: '~$10/month, ONLY from September to November when Core 1 and Core 2 are both training. Compute is the real bottleneck, not courses.' },
-              { name: 'Kaggle', text: '~30 free GPU hours per week. Covers August and September at no cost.' },
-              { name: 'Warning', warn: true, text: 'The DigitalOcean credit in the GitHub pack EXCLUDES GPU Droplets. Do not plan on it for training.' }
+            title: 'COST CONTROL', items: [
+              { name: 'Existing tools', text: 'Use tools and accounts already available where appropriate; confirm current plan limits before relying on them.' },
+              { name: 'Client costs', text: 'Agree on paid APIs, hosting, and third-party subscriptions with the client before incurring costs.' },
+              { name: 'Compute', warn: true, text: 'No paid GPU or hosting requirement is assumed for the initial plan.' }
             ] }
         },
         // resource src colours: free=green, dc=DataCamp blue, edu=Educative purple, frozen=grey
         notRecommended: {
-          title: 'DELIBERATELY NOT RECOMMENDED', items: [
-            { name: 'fast.ai', text: 'Excellent, but it teaches TOP-DOWN (use the library first, understand later). My problem is the opposite — the EMAI interview probes bottom-up understanding, so Karpathy + Bourke serve me better. Return to fast.ai after.' },
-            { name: 'Andrew Ng’s Deep Learning Specialization', text: 'Good and famous, but slow — and its NumPy-from-scratch assignments overlap heavily with micrograd, which teaches the same thing faster and better.' },
-            { name: 'Any Udemy course', text: 'Better free material exists for every phase.' }
+          title: 'DELIBERATELY DEFER', items: [
+            { name: 'Advanced model building', text: 'Defer deep learning, fine-tuning, and agent frameworks until the data foundations, first client-ready sample, and programme-fit check are complete.' },
+            { name: 'Unpublished Learning Guide chapters', text: 'Do not plan against stub chapters; return when the content is published and relevant to a chosen project.' },
+            { name: 'Unverified credentials', text: 'Do not describe Learning Guide work as accredited academic credit unless the institution confirms it.' }
           ] },
         julyActions: {
-          title: 'JULY ACTION LIST',
-          caption: 'Karpathy will not make sense before Phase 3. Opening it early is the most common way people waste a month.',
+          title: 'START HERE',
+          caption: 'The listed 40 hours per week is total capacity across work and study; no split is assumed. Reassess around 2 March 2027.',
           items: [
-            { id: 'pgj1', label: 'Activate DataCamp via GitHub Student Pack. DO NOT PAY.' },
-            { id: 'pgj2', label: 'Activate Educative via the pack (6 months).' },
-            { id: 'pgj3', label: 'DO NOT activate Frontend Masters. Save it for January.' },
-            { id: 'pgj4', label: 'DO NOT subscribe to Scrimba. Revisit January.' },
-            { id: 'pgj5', label: 'Watch 3Blue1Brown linear algebra series (3 hours, week one).' },
-            { id: 'pgj6', label: 'Read “How to Read a Paper” by Keshav (20 minutes).' },
-            { id: 'pgj7', label: 'Bookmark Karpathy Zero to Hero and LEAVE IT CLOSED until September.' }
+            { id: 'career-guide-data-primer', label: 'Review the published Data primers and choose one small dataset for a service sample.' },
+            { id: 'career-guide-data-sql', label: 'Work through the relevant SQL/data chapters and record one completed exercise.' },
+            { id: 'career-freelance-offer', label: 'Draft one narrow, honest data or automation service offer based on skills already demonstrated.' },
+            { id: 'career-workload-check', label: 'Protect UoPeople coursework and track actual total hours before adding optional work.' }
           ] },
         strips: [
-          { name: 'MATHEMATICS', sub: 'small doses weekly — NEVER a blocking phase', items: [
-            { name: 'Linear algebra intuition', res: { label: '3Blue1Brown — Essence of Linear Algebra', url: 'https://www.3blue1brown.com/topics/linear-algebra', src: 'free' }, note: '15 videos, ~3 hours. WATCH IN THE FIRST TWO WEEKS. Non-negotiable.' },
-            { name: 'Linear algebra depth', res: { label: 'MIT 18.06 (Strang) on OCW', url: 'https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/', src: 'free' }, note: 'Dip in as needed. DO NOT try to finish it.' },
-            { name: 'Probability & statistics', res: { label: 'StatQuest (Josh Starmer)', url: 'https://www.youtube.com/@statquest', src: 'free' }, note: 'Clearest statistics teaching available.' },
-            { name: 'Statistics practice', res: { label: 'DataCamp — Introduction to Statistics in Python', url: 'https://www.datacamp.com/courses/introduction-to-statistics-in-python', src: 'dc' } },
-            { name: 'Reference', res: { label: 'Mathematics for Machine Learning (free PDF)', url: 'https://mml-book.github.io', src: 'free' }, note: 'REFERENCE, not a read-through.' },
-            { name: 'Information theory & entropy', res: { label: 'StatQuest on cross-entropy, then mml-book', url: 'https://www.youtube.com/@statquest', src: 'free' } } ] },
-          { name: 'RESEARCH PRACTICE', sub: 'runs from week one', amber: true,
-            flag: 'My weakest area — and the one EMAI weighs most heavily.',
-            caption: 'No course exists for this. That is exactly why so few applicants have it.',
-            items: [
-            { name: 'Reading papers', res: { label: '“How to Read a Paper” — S. Keshav (3-page PDF)', url: 'https://web.stanford.edu/class/ee384m/Handouts/HowtoReadPaper.pdf', src: 'free' }, note: 'READ IT TODAY. Then apply the three-pass method to “Attention Is All You Need” and the NLLB paper.' },
-            { name: 'NLP theory', res: { label: 'Jurafsky & Martin — Speech and Language Processing, 3rd ed draft', url: 'https://web.stanford.edu/~jurafsky/slp3/', src: 'free' }, note: 'The standard textbook. Read ONLY the tokenisation and machine translation chapters, for now.' },
-            { name: 'LaTeX', res: { label: 'Overleaf free tutorial + their ACL and arXiv templates', url: 'https://www.overleaf.com/learn', src: 'free' } },
-            { name: 'Experiment tracking & ablations', res: { label: 'W&B free courses', url: 'https://www.wandb.courses', src: 'free' }, note: 'Imitate the ablation tables in every paper I read.' },
-            { name: 'Finding papers', res: { label: 'Papers with Code · arXiv cs.CL', url: 'https://paperswithcode.com', src: 'free' } } ] }
+          { name: 'DATA TRACK · PUBLISHED CHAPTERS', sub: 'learn only what the next deliverable needs', items: [
+            { name: 'DATA-P01 · What is a database?', res: { label: 'Learning Guide chapter', url: '../Learning%20Guide/05-data/00-primer/01-what-is-a-database.md', src: 'free' } },
+            { name: 'DATA-P02 · Your first SQL queries', res: { label: 'Learning Guide chapter', url: '../Learning%20Guide/05-data/00-primer/02-your-first-sql-queries.md', src: 'free' } },
+            { name: 'DATA-01 · Relational modeling', res: { label: 'Learning Guide chapter', url: '../Learning%20Guide/05-data/01-relational-modeling-keys-and-normalization.md', src: 'free' } },
+            { name: 'DATA-02 · Queries, joins, and aggregations', res: { label: 'Learning Guide chapter', url: '../Learning%20Guide/05-data/02-sql-queries-joins-aggregations-and-lateral.md', src: 'free' } },
+            { name: 'DATA-09/10 · Analytics views and BI dashboards', res: { label: 'Learning Guide chapter', url: '../Learning%20Guide/05-data/09-analytics-views-and-least-privilege-roles.md', src: 'free' }, note: 'Use only when the reporting deliverable needs these topics.' } ] },
+          { name: 'AUTOMATION & AI · PUBLISHED PRIMERS', sub: 'later chapters are not assumed published', items: [
+            { name: 'AI-P01 · AI, ML, and LLMs in plain language', res: { label: 'Learning Guide primer', url: '../Learning%20Guide/07-automation-ai/00-primer/01-ai-ml-and-llms-in-plain-language.md', src: 'free' } },
+            { name: 'AI-P02 · APIs and automation thinking', res: { label: 'Learning Guide primer', url: '../Learning%20Guide/07-automation-ai/00-primer/02-calling-apis-and-automation-thinking.md', src: 'free' } }
+          ] }
         ],
-        jsBanner: 'JAVASCRIPT IS NOT ON THIS PATH. None of the four EMAI core projects use a single line of JavaScript. The entire portfolio is Python. If the agent needs a UI, use Streamlit or Gradio (Python, 20 lines). JS feeds freelance income and frontend work — both real goals, neither is THIS goal. The JS track stays FROZEN until January 2027.',
+        jsBanner: 'The Data & AI path is not a fixed sequence of advanced AI topics. Build practical Python/SQL and automation skills around current work; explore deeper AI only after the foundations, client work, and programme fit justify it.',
         criticalPath: {
           nodes: [
-            { label: 'Python data model' }, { label: 'NumPy & array thinking' }, { label: 'Git & pytest (parallel, cheap)' },
-            { label: 'PyTorch tensors & autograd' }, { label: 'MICROGRAD — backprop from scratch' }, { label: 'the hand-written training loop' },
-            { label: 'Hugging Face + sentencepiece' },
-            { label: 'BUILD: Burmese Mini-GPT', build: 'C2' },
-            { label: 'LoRA & PEFT' },
-            { label: 'BUILD: Burmese Translator', build: 'C1' },
-            { label: 'embeddings, RAG, agents' },
-            { label: 'BUILD: Research Assistant Agent', build: 'C3' }
+            { label: 'Published Data primers' },
+            { label: 'SQL, data quality, and reporting' },
+            { label: 'BUILD: data service sample', build: 'C1' },
+            { label: 'Published automation/AI primers' },
+            { label: 'APIs, webhooks, and n8n' },
+            { label: 'BUILD: workflow automation demo', build: 'C2' },
+            { label: 'Check Erasmus programme fit and requirements' },
+            { label: 'BUILD: optional applied AI capstone', build: 'C3' }
           ],
-          caption: 'Maths runs alongside from week one in small doses. You do not need to finish linear algebra before starting NumPy — you need enough to know what a matrix multiply means, then you learn the rest when a project forces you to.'
+          caption: 'Published Data chapters are the practical foundation. The Automation & AI primers introduce concepts; advanced chapters and a capstone remain optional until their status, programme fit, and available time are confirmed.'
         },
         phases: [
           { n: 0, name: 'Python, properly', weeks: 'weeks 1–4 · July', hours: '30 h',
@@ -2211,9 +2016,9 @@ class Component extends DCLogic {
     // ----- navigation / shell -----
     const NAV = [
       { id: 'home', initials: '◈', label: 'Home', short: 'Home' },
-      { id: 'plan', initials: 'SA', label: 'Study Abroad Plan', short: 'Study', scope: 'Chinese/HSK, CSCA, IELTS, and all first-step preparation live here.' },
-      { id: 'pf', initials: 'PB', label: 'Portfolio Building Plan', short: 'Portfolio', scope: 'The EMAI application engine: credit gate, four projects, skills chain, documents, timeline.', feeds: 'feeds EMAI (Tier 1) + Programming' },
-      { id: 'pg', initials: 'PR', label: 'Programming Plan', short: 'Code', scope: 'Feeds the Portfolio Building Plan: five Python phases → the EMAI projects. JS track frozen until Jan 2027.', feeds: 'feeds Portfolio Building' },
+      { id: 'plan', initials: 'SA', label: 'Study Abroad Plan', short: 'Study', scope: 'Erasmus-first applications, English-exemption request, China language option, and verified next-cycle dates.' },
+      { id: 'pf', initials: 'CF', label: 'Career & Freelancing Plan', short: 'Career', scope: 'Freelance-first service offers, client/project delivery, portfolio evidence, and later job-search readiness.', feeds: 'supports income + Erasmus evidence' },
+      { id: 'pg', initials: 'DA', label: 'Data & AI Learning Plan', short: 'Data/AI', scope: 'Learning Guide path for data, analytics, APIs, automation, and applied AI; supports career and Erasmus readiness.', feeds: 'feeds Career + Study Abroad' },
       { id: 'x3', initials: 'HB', label: 'Hobby Plan', short: 'Hobby', soon: true, scope: 'Video editing, 3D modelling, instrument learning. To be updated.' },
       { id: 'x4', initials: 'HC', label: 'Healthcare Plan', short: 'Health', soon: true, scope: 'Fitness, recipe learning. To be updated.' }
     ];
@@ -2511,11 +2316,11 @@ class Component extends DCLogic {
       };
     };
     const pfProjects = P.projects.core.map(projCard);
-    const pfAddUnlocked = !!(checks['pfp1'] && checks['pfp2']);
+    const pfAddUnlocked = !!(checks['career-project-data'] && checks['career-project-automation']);
     const pfAddProjects = P.projects.additional.map(p => Object.assign(projCard(p), { op: pfAddUnlocked ? 1 : 0.45 }));
     const pfAddNote = pfAddUnlocked
-      ? 'Core 1 and Core 2 are done — but ALL FIVE stay FROZEN until 2027. Then: pick at most ONE.'
-      : 'ALL FIVE FROZEN until 2027 — greyed until Core 1 and Core 2 are marked done.';
+      ? 'The first data and automation deliverables are done — choose an optional improvement only if there is capacity.'
+      : 'Optional client-led work stays secondary until the first data and automation deliverables are complete.';
     const pfAddNoteFg = pfAddUnlocked ? 'var(--good)' : 'var(--text-soft)';
 
     // Zone C — critical path, collapsible groups, track cards
@@ -2611,16 +2416,16 @@ class Component extends DCLogic {
       };
     });
 
-    // pf timeline · Jul 2026 → Mar 2027 (same visual language as the Study Abroad Gantt)
-    const PF_M = 9;
+    // Career timeline · Dec 2026 → Mar 2027
+    const PF_M = 4;
     const pfPct = (m) => (m / PF_M * 100).toFixed(3) + '%';
-    let pfNowIdx = (nowD.getFullYear() - 2026) * 12 + nowD.getMonth() - 6;
+    let pfNowIdx = (nowD.getFullYear() - 2026) * 12 + nowD.getMonth() - 11;
     pfNowIdx = Math.max(0, Math.min(PF_M - 1, pfNowIdx));
-    const PF_MN = ['Jul 26', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec', 'Jan 27', 'Feb', 'Mar'];
+    const PF_MN = ['Dec 26', 'Jan 27', 'Feb', 'Mar'];
     const pfTlMonths = PF_MN.map((lb, i) => ({ left: pfPct(i), w: pfPct(1), label: lb,
       fw: i === pfNowIdx ? 700 : 600, fg: i === pfNowIdx ? 'var(--accent)' : 'var(--text-faint)' }));
     const pfGrid = [];
-    for (let i = 0; i <= PF_M; i++) pfGrid.push({ left: pfPct(i), c: (i === 0 || i === 6 || i === PF_M) ? 'var(--border)' : 'var(--border-soft)' });
+    for (let i = 0; i <= PF_M; i++) pfGrid.push({ left: pfPct(i), c: (i === 0 || i === PF_M) ? 'var(--border)' : 'var(--border-soft)' });
     const openPfTask = (id) => () => this.setState({ panel: 'pftask:' + id });
     const pfBar = (b) => {
       const linked = !!b.id; const done = linked && !!checks[b.id];
@@ -2635,30 +2440,19 @@ class Component extends DCLogic {
       };
     };
     const PF_LANES = [
-      { name: 'Deadlines', rows: 2, bars: [
-        { row: 0, s: 0, e: 1, warn: true, label: 'ECTS email · July' },
-        { row: 1, s: 4.5, e: 5.7, warn: true, label: 'EMAI window · ~15 Nov – 20 Dec' },
-        { row: 0, s: 6, e: 8.3, warn: true, label: 'Results · before ~10 Mar' } ] },
+      { name: 'Programme verification', rows: 2, bars: [
+        { row: 0, s: 0, e: 2, id: 'career-gate-current', label: 'Eligibility, credits, English evidence' },
+        { row: 1, s: 0, e: 4, id: 'career-doc-transcript', label: 'Transcript and course mapping' } ] },
       { name: 'Learning', rows: 2, bars: [
-        { row: 0, s: 0, e: 1.5, label: 'Phase 0–1 · Python + NumPy' },
-        { row: 1, s: 1, e: 2, label: 'Phase 2 · Git + pytest' },
-        { row: 0, s: 1.5, e: 2.7, label: 'Phase 3 · PyTorch + micrograd' },
-        { row: 1, s: 2.5, e: 3, label: 'Phase 4 · HF toolchain' } ] },
-      { name: 'Gate & docs', rows: 3, bars: [
-        { row: 0, s: 0, e: 1, id: 'pfgate', label: 'ECTS table + email EMAI' },
-        { row: 0, s: 4, e: 5, id: 'pfm5c', label: 'CV · letter · video' },
-        { row: 1, s: 0, e: 5, id: 'pfd7', label: 'Recommendation letters: ask → secured' },
-        { row: 2, s: 0, e: 3, id: 'p1b', label: 'IELTS: book → sit (shared)' } ] },
-      { name: 'Projects', rows: 3, bars: [
-        { row: 0, s: 0, e: 1, id: 'pfp4', label: 'Core 4 · Yever (early win)' },
-        { row: 0, s: 2, e: 4, id: 'pfp2', label: 'Core 2 · Mini-GPT: scope → built' },
-        { row: 1, s: 3, e: 5, id: 'pfm5a', label: 'Core 1 · baseline → LoRA → error analysis' },
-        { row: 1, s: 6, e: 8, id: 'pfm7a', label: 'Core 1 finished + paper' },
-        { row: 2, s: 6, e: 8, id: 'pfp3', label: 'Core 3 · agent (deferred, fast)' } ] },
-      { name: 'Applications', rows: 2, bars: [
-        { row: 0, s: 4.5, e: 5.2, id: 'p2a', label: 'EMAI: submit first week' },
-        { row: 1, s: 4.5, e: 5.7, id: 'pfm6b', label: 'Sibling EMJMDs' },
-        { row: 0, s: 6, e: 8.3, id: 'pfm7b', label: 'Results wait' } ] }
+        { row: 0, s: 0, e: 2, label: 'Data foundations · build first report' },
+        { row: 1, s: 1, e: 3, label: 'APIs, n8n, validation · practical demo' } ] },
+      { name: 'Deliverables', rows: 3, bars: [
+        { row: 0, s: 0, e: 2, id: 'career-project-data', label: 'Data cleanup and reporting sample' },
+        { row: 1, s: 1, e: 3, id: 'career-project-automation', label: 'Workflow automation demo' },
+        { row: 2, s: 3, e: 4, id: 'career-project-capstone', label: 'Optional capstone, if verified and feasible' } ] },
+      { name: 'Freelance and review', rows: 2, bars: [
+        { row: 0, s: 0, e: 4, id: 'career-doc-cv', label: 'Positioning and outreach from completed work' },
+        { row: 1, s: 3, e: 4, id: 'career-review-2027-03', label: 'Review actual outcomes and capacity' } ] }
     ];
     const pfTlLanes = PF_LANES.map(L => ({ name: L.name, h: 14 + L.rows * 32, grid: pfGrid, bars: L.bars.map(pfBar) }));
 
@@ -2878,7 +2672,7 @@ class Component extends DCLogic {
       stFocusText: PLANS.home.strategy.focus.text,
       stRoutes: PLANS.home.strategy.focus.routes.map(r => ({
         label: r.label, bg: TONES[r.tone].bg, fg: TONES[r.tone].fg,
-        go: () => this.setState({ nav: 'plan', panel: null, sel: r.go })
+        go: () => this.setState({ nav: r.nav || 'plan', panel: null, sel: r.go || '' })
       })),
       stParallelTitle: PLANS.home.strategy.parallel.title,
       stParallelText: PLANS.home.strategy.parallel.text,
